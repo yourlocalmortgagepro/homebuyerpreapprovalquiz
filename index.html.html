@@ -1,0 +1,2511 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Home Buyer Pre-Approval Quiz | Dennis Fields | Your Local Mortgage Pro</title>
+<meta name="description" content="Find out exactly what you qualify for in 60 seconds. Free pre-approval quiz for NC, SC & VA home buyers.">
+
+<!-- Meta Pixel Placeholder -->
+<script>
+  // META PIXEL CODE - Replace YOUR_PIXEL_ID with actual pixel ID
+  // !function(f,b,e,v,n,t,s){...}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');
+  // fbq('init', 'YOUR_PIXEL_ID');
+  // fbq('track', 'PageView');
+</script>
+
+<!-- Google Analytics GA4 Placeholder -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=YOUR_GA4_ID"></script>
+<script>
+  // window.dataLayer = window.dataLayer || [];
+  // function gtag(){dataLayer.push(arguments);}
+  // gtag('js', new Date());
+  // gtag('config', 'YOUR_GA4_ID');
+</script>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+<style>
+  :root {
+    --navy: #1B2A4A;
+    --navy-dark: #111d35;
+    --navy-light: #243563;
+    --green: #00A651;
+    --green-dark: #008a42;
+    --green-light: #00c962;
+    --gold: #F5A623;
+    --gold-dark: #d4891a;
+    --white: #FFFFFF;
+    --off-white: #F5F7FA;
+    --gray: #8892a4;
+    --light-border: #dde3ef;
+    --shadow: 0 8px 40px rgba(27,42,74,0.13);
+    --shadow-lg: 0 20px 60px rgba(27,42,74,0.18);
+  }
+
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+
+  body {
+    font-family: 'DM Sans', sans-serif;
+    background: var(--off-white);
+    color: var(--navy);
+    min-height: 100vh;
+    overflow-x: hidden;
+  }
+
+  /* ===== HERO SECTION ===== */
+  .hero {
+    background: linear-gradient(135deg, var(--navy-dark) 0%, var(--navy) 50%, var(--navy-light) 100%);
+    position: relative;
+    overflow: hidden;
+    padding: 0;
+  }
+
+  .hero::before {
+    content: '';
+    position: absolute;
+    top: -50%;
+    right: -20%;
+    width: 600px;
+    height: 600px;
+    background: radial-gradient(circle, rgba(0,166,81,0.15) 0%, transparent 70%);
+    pointer-events: none;
+  }
+
+  .hero::after {
+    content: '';
+    position: absolute;
+    bottom: -30%;
+    left: -10%;
+    width: 400px;
+    height: 400px;
+    background: radial-gradient(circle, rgba(245,166,35,0.08) 0%, transparent 70%);
+    pointer-events: none;
+  }
+
+  .hero-inner {
+    max-width: 1100px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 1fr 380px;
+    align-items: end;
+    gap: 40px;
+    padding: 60px 30px 0;
+    position: relative;
+    z-index: 2;
+  }
+
+  .hero-content { padding-bottom: 60px; }
+
+  .trust-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    background: rgba(0,166,81,0.15);
+    border: 1px solid rgba(0,166,81,0.3);
+    color: var(--green-light);
+    padding: 6px 16px;
+    border-radius: 50px;
+    font-size: 13px;
+    font-weight: 600;
+    letter-spacing: 0.05em;
+    margin-bottom: 24px;
+    text-transform: uppercase;
+  }
+
+  .trust-badge::before { content: '✓'; font-weight: 900; }
+
+  .hero h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(32px, 5vw, 52px);
+    font-weight: 900;
+    color: var(--white);
+    line-height: 1.1;
+    margin-bottom: 20px;
+  }
+
+  .hero h1 span {
+    color: var(--green);
+    display: block;
+  }
+
+  .hero-sub {
+    font-size: 17px;
+    color: rgba(255,255,255,0.75);
+    line-height: 1.6;
+    margin-bottom: 36px;
+    max-width: 480px;
+  }
+
+  .hero-stats {
+    display: flex;
+    gap: 32px;
+    margin-bottom: 40px;
+    flex-wrap: wrap;
+  }
+
+  .stat {
+    text-align: center;
+  }
+
+  .stat-num {
+    font-family: 'Playfair Display', serif;
+    font-size: 28px;
+    font-weight: 700;
+    color: var(--gold);
+    display: block;
+  }
+
+  .stat-label {
+    font-size: 12px;
+    color: rgba(255,255,255,0.6);
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+  }
+
+  .hero-btns {
+    display: flex;
+    gap: 16px;
+    flex-wrap: wrap;
+  }
+
+  .btn-primary {
+    background: var(--green);
+    color: var(--white);
+    border: none;
+    padding: 16px 32px;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.2s;
+    font-family: 'DM Sans', sans-serif;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+  }
+
+  .btn-primary:hover {
+    background: var(--green-dark);
+    transform: translateY(-2px);
+    box-shadow: 0 8px 24px rgba(0,166,81,0.35);
+  }
+
+  .btn-secondary {
+    background: transparent;
+    color: var(--white);
+    border: 2px solid rgba(255,255,255,0.4);
+    padding: 16px 32px;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.2s;
+    font-family: 'DM Sans', sans-serif;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+  }
+
+  .btn-secondary:hover {
+    border-color: var(--gold);
+    color: var(--gold);
+    transform: translateY(-2px);
+  }
+
+  .hero-photo {
+    position: relative;
+    display: flex;
+    align-items: flex-end;
+    justify-content: center;
+  }
+
+  .hero-photo img {
+    width: 100%;
+    max-width: 360px;
+    border-radius: 16px 16px 0 0;
+    display: block;
+    object-fit: cover;
+    object-position: top;
+    height: 420px;
+    filter: brightness(1.05);
+  }
+
+  .photo-card {
+    position: absolute;
+    bottom: 20px;
+    left: -20px;
+    background: var(--white);
+    border-radius: 12px;
+    padding: 12px 18px;
+    box-shadow: var(--shadow);
+    min-width: 200px;
+  }
+
+  .photo-card-name {
+    font-weight: 700;
+    color: var(--navy);
+    font-size: 14px;
+  }
+
+  .photo-card-title {
+    font-size: 12px;
+    color: var(--gray);
+    margin: 2px 0;
+  }
+
+  .photo-card-nmls {
+    font-size: 11px;
+    color: var(--green);
+    font-weight: 600;
+  }
+
+  .stars {
+    color: var(--gold);
+    font-size: 13px;
+    margin-top: 4px;
+  }
+
+  .review-links {
+    display: flex;
+    gap: 14px;
+    flex-wrap: wrap;
+    margin-bottom: 28px;
+  }
+
+  .review-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    background: rgba(255,255,255,0.08);
+    border: 1px solid rgba(255,255,255,0.2);
+    color: rgba(255,255,255,0.85);
+    padding: 7px 16px;
+    border-radius: 50px;
+    font-size: 13px;
+    font-weight: 500;
+    text-decoration: none;
+    transition: all 0.2s;
+  }
+
+  .review-link:hover {
+    background: rgba(245,166,35,0.15);
+    border-color: var(--gold);
+    color: var(--gold);
+  }
+
+  .strike-rate-explainer {
+    background: linear-gradient(135deg, rgba(0,166,81,0.08), rgba(0,166,81,0.03));
+    border: 1px solid rgba(0,166,81,0.25);
+    border-radius: 12px;
+    padding: 16px 18px;
+    margin-bottom: 22px;
+  }
+
+  .strike-rate-explainer p {
+    font-size: 13px;
+    color: var(--gray);
+    line-height: 1.6;
+    margin-top: 8px;
+  }
+
+  .strike-rate-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    color: var(--green-dark);
+    font-weight: 700;
+    font-size: 15px;
+    text-decoration: underline;
+    cursor: pointer;
+    border: none;
+    background: none;
+    font-family: 'DM Sans', sans-serif;
+    padding: 0;
+  }
+
+  .strike-rate-link:hover { color: var(--green); }
+
+  .income-checkbox-grid {
+    display: grid;
+    gap: 10px;
+    margin-bottom: 28px;
+  }
+
+  .income-checkbox-item {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    background: var(--off-white);
+    border: 2px solid var(--light-border);
+    border-radius: 10px;
+    padding: 13px 16px;
+    cursor: pointer;
+    transition: all 0.18s;
+    font-size: 15px;
+    font-weight: 500;
+    color: var(--navy);
+  }
+
+  .income-checkbox-item:hover {
+    border-color: var(--green);
+    background: rgba(0,166,81,0.04);
+  }
+
+  .income-checkbox-item input[type="checkbox"] {
+    width: 20px;
+    height: 20px;
+    accent-color: var(--green);
+    cursor: pointer;
+    flex-shrink: 0;
+  }
+
+  .income-checkbox-item.checked {
+    border-color: var(--green);
+    background: rgba(0,166,81,0.07);
+  }
+
+  /* ===== QUIZ SECTION ===== */
+  #quiz-section {
+    max-width: 720px;
+    margin: -30px auto 60px;
+    padding: 0 20px;
+    position: relative;
+    z-index: 10;
+  }
+
+  .quiz-card {
+    background: var(--white);
+    border-radius: 20px;
+    box-shadow: var(--shadow-lg);
+    overflow: hidden;
+    display: none;
+    animation: slideIn 0.35s ease;
+  }
+
+  .quiz-card.active { display: block; }
+
+  @keyframes slideIn {
+    from { opacity: 0; transform: translateY(16px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+
+  .quiz-header {
+    background: linear-gradient(135deg, var(--navy) 0%, var(--navy-light) 100%);
+    padding: 24px 32px 20px;
+    position: relative;
+  }
+
+  .quiz-header-top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 16px;
+  }
+
+  .quiz-type-badge {
+    font-size: 12px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: var(--green-light);
+    background: rgba(0,166,81,0.15);
+    padding: 4px 12px;
+    border-radius: 50px;
+  }
+
+  .quiz-step-count {
+    font-size: 13px;
+    color: rgba(255,255,255,0.6);
+  }
+
+  .progress-bar-wrap {
+    background: rgba(255,255,255,0.15);
+    border-radius: 50px;
+    height: 6px;
+    overflow: hidden;
+  }
+
+  .progress-bar-fill {
+    height: 100%;
+    background: linear-gradient(90deg, var(--green), var(--green-light));
+    border-radius: 50px;
+    transition: width 0.4s ease;
+  }
+
+  .progress-label {
+    font-size: 12px;
+    color: rgba(255,255,255,0.5);
+    margin-top: 8px;
+    text-align: right;
+  }
+
+  .quiz-body {
+    padding: 36px 32px 32px;
+  }
+
+  .quiz-question {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(20px, 3vw, 26px);
+    font-weight: 700;
+    color: var(--navy);
+    margin-bottom: 10px;
+    line-height: 1.3;
+  }
+
+  .quiz-sub {
+    font-size: 14px;
+    color: var(--gray);
+    margin-bottom: 28px;
+    line-height: 1.5;
+  }
+
+  /* Answer Options */
+  .options-grid {
+    display: grid;
+    gap: 12px;
+    margin-bottom: 28px;
+  }
+
+  .options-grid.two-col {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .option-btn {
+    background: var(--off-white);
+    border: 2px solid var(--light-border);
+    border-radius: 12px;
+    padding: 16px 20px;
+    font-size: 15px;
+    font-weight: 600;
+    color: var(--navy);
+    cursor: pointer;
+    transition: all 0.18s;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    font-family: 'DM Sans', sans-serif;
+    text-align: left;
+  }
+
+  .option-btn:hover {
+    border-color: var(--green);
+    background: rgba(0,166,81,0.05);
+    transform: translateX(4px);
+  }
+
+  .option-btn.selected {
+    border-color: var(--green);
+    background: rgba(0,166,81,0.08);
+    color: var(--green-dark);
+  }
+
+  .option-icon {
+    font-size: 22px;
+    min-width: 28px;
+    text-align: center;
+  }
+
+  /* Input fields */
+  .quiz-input {
+    width: 100%;
+    border: 2px solid var(--light-border);
+    border-radius: 10px;
+    padding: 14px 18px;
+    font-size: 16px;
+    font-family: 'DM Sans', sans-serif;
+    color: var(--navy);
+    background: var(--off-white);
+    transition: border-color 0.2s;
+    margin-bottom: 8px;
+    outline: none;
+  }
+
+  .quiz-input:focus {
+    border-color: var(--green);
+    background: white;
+  }
+
+  .quiz-input::placeholder { color: #b0bac9; }
+
+  /* Slider */
+  .slider-wrap {
+    padding: 10px 0 20px;
+  }
+
+  .slider-value {
+    font-family: 'Playfair Display', serif;
+    font-size: 36px;
+    font-weight: 700;
+    color: var(--navy);
+    text-align: center;
+    margin-bottom: 16px;
+  }
+
+  .slider-value span {
+    color: var(--green);
+  }
+
+  input[type="range"] {
+    width: 100%;
+    height: 6px;
+    border-radius: 50px;
+    background: var(--light-border);
+    outline: none;
+    -webkit-appearance: none;
+    cursor: pointer;
+    margin-bottom: 12px;
+  }
+
+  input[type="range"]::-webkit-slider-thumb {
+    -webkit-appearance: none;
+    width: 24px;
+    height: 24px;
+    border-radius: 50%;
+    background: var(--green);
+    box-shadow: 0 2px 8px rgba(0,166,81,0.4);
+    cursor: pointer;
+  }
+
+  .slider-labels {
+    display: flex;
+    justify-content: space-between;
+    font-size: 12px;
+    color: var(--gray);
+  }
+
+  /* Nav buttons */
+  .quiz-nav {
+    display: flex;
+    gap: 12px;
+    justify-content: flex-end;
+    align-items: center;
+    padding-top: 8px;
+    border-top: 1px solid var(--light-border);
+  }
+
+  .btn-back {
+    background: transparent;
+    border: 2px solid var(--light-border);
+    color: var(--gray);
+    padding: 12px 24px;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.2s;
+    font-family: 'DM Sans', sans-serif;
+  }
+
+  .btn-back:hover { border-color: var(--navy); color: var(--navy); }
+
+  .btn-next {
+    background: var(--green);
+    color: white;
+    border: none;
+    padding: 13px 32px;
+    border-radius: 8px;
+    font-size: 15px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: all 0.2s;
+    font-family: 'DM Sans', sans-serif;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+
+  .btn-next:hover {
+    background: var(--green-dark);
+    transform: translateY(-1px);
+    box-shadow: 0 6px 20px rgba(0,166,81,0.3);
+  }
+
+  /* Consent */
+  .consent-block {
+    background: var(--off-white);
+    border-radius: 10px;
+    padding: 16px;
+    margin-bottom: 20px;
+  }
+
+  .consent-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    margin-bottom: 12px;
+    font-size: 12px;
+    color: var(--gray);
+    line-height: 1.5;
+  }
+
+  .consent-item:last-child { margin-bottom: 0; }
+
+  .consent-item input[type="checkbox"] {
+    min-width: 18px;
+    height: 18px;
+    accent-color: var(--green);
+    cursor: pointer;
+    margin-top: 1px;
+  }
+
+  .compliance-note {
+    font-size: 11px;
+    color: #b0bac9;
+    text-align: center;
+    margin-top: 16px;
+    line-height: 1.5;
+  }
+
+  /* Thank you page */
+  .thank-you-card {
+    background: var(--white);
+    border-radius: 20px;
+    box-shadow: var(--shadow-lg);
+    padding: 48px 40px;
+    text-align: center;
+    display: none;
+    animation: slideIn 0.4s ease;
+  }
+
+  .thank-you-card.active { display: block; }
+
+  .ty-icon {
+    width: 80px;
+    height: 80px;
+    background: linear-gradient(135deg, var(--green), var(--green-light));
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 24px;
+    font-size: 36px;
+  }
+
+  .ty-title {
+    font-family: 'Playfair Display', serif;
+    font-size: 32px;
+    font-weight: 900;
+    color: var(--navy);
+    margin-bottom: 12px;
+  }
+
+  .ty-sub {
+    font-size: 16px;
+    color: var(--gray);
+    line-height: 1.6;
+    max-width: 480px;
+    margin: 0 auto 32px;
+  }
+
+  .ty-btn {
+    background: var(--green);
+    color: white;
+    border: none;
+    padding: 16px 40px;
+    border-radius: 10px;
+    font-size: 17px;
+    font-weight: 700;
+    cursor: pointer;
+    font-family: 'DM Sans', sans-serif;
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    text-decoration: none;
+    transition: all 0.2s;
+    margin-bottom: 20px;
+  }
+
+  .ty-btn:hover {
+    background: var(--green-dark);
+    transform: translateY(-2px);
+    box-shadow: 0 8px 24px rgba(0,166,81,0.35);
+  }
+
+  .ty-contact {
+    font-size: 14px;
+    color: var(--gray);
+    margin-top: 16px;
+  }
+
+  .ty-contact a {
+    color: var(--green);
+    font-weight: 600;
+    text-decoration: none;
+  }
+
+  /* Path selector (landing) */
+  #landing-card {
+    background: var(--white);
+    border-radius: 20px;
+    box-shadow: var(--shadow-lg);
+    padding: 40px 32px;
+    text-align: center;
+    animation: slideIn 0.4s ease;
+  }
+
+  .landing-title {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(22px, 4vw, 32px);
+    font-weight: 900;
+    color: var(--navy);
+    margin-bottom: 10px;
+    line-height: 1.2;
+  }
+
+  .landing-sub {
+    font-size: 15px;
+    color: var(--gray);
+    margin-bottom: 32px;
+    line-height: 1.5;
+  }
+
+  .path-btns {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 16px;
+    max-width: 500px;
+    margin: 0 auto;
+  }
+
+  .path-btn {
+    border: 2px solid var(--light-border);
+    border-radius: 14px;
+    padding: 28px 20px;
+    cursor: pointer;
+    transition: all 0.2s;
+    background: var(--off-white);
+    font-family: 'DM Sans', sans-serif;
+    text-align: center;
+  }
+
+  .path-btn:hover {
+    border-color: var(--green);
+    background: rgba(0,166,81,0.04);
+    transform: translateY(-3px);
+    box-shadow: 0 8px 24px rgba(0,166,81,0.15);
+  }
+
+  .path-btn-icon { font-size: 40px; margin-bottom: 12px; display: block; }
+  .path-btn-label { font-size: 17px; font-weight: 700; color: var(--navy); display: block; margin-bottom: 4px; }
+  .path-btn-sub { font-size: 12px; color: var(--gray); }
+
+  .time-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    background: rgba(245,166,35,0.1);
+    border: 1px solid rgba(245,166,35,0.3);
+    color: var(--gold-dark);
+    padding: 6px 14px;
+    border-radius: 50px;
+    font-size: 13px;
+    font-weight: 600;
+    margin-bottom: 24px;
+  }
+
+  /* ===== REVIEWS SECTION ===== */
+  .reviews-section {
+    background: linear-gradient(135deg, var(--navy-dark) 0%, var(--navy) 100%);
+    padding: 70px 30px;
+    position: relative;
+    overflow: hidden;
+  }
+
+  .reviews-section::before {
+    content: '';
+    position: absolute;
+    top: -30%;
+    right: -10%;
+    width: 500px;
+    height: 500px;
+    background: radial-gradient(circle, rgba(0,166,81,0.1) 0%, transparent 70%);
+    pointer-events: none;
+  }
+
+  .reviews-inner {
+    max-width: 1100px;
+    margin: 0 auto;
+    position: relative;
+    z-index: 2;
+  }
+
+  .reviews-inner .section-label {
+    color: var(--green-light);
+  }
+
+  .reviews-sub {
+    text-align: center;
+    color: rgba(255,255,255,0.65);
+    font-size: 15px;
+    margin-bottom: 40px;
+    line-height: 1.6;
+  }
+
+  #ss-custom-reviews-widget-root {
+    margin-bottom: 36px;
+  }
+
+  /* Show only first 3 reviews */
+  #ss-custom-reviews-widget-root > * > *:nth-child(n+4) {
+    display: none !important;
+  }
+
+  .reviews-cta {
+    display: flex;
+    justify-content: center;
+    gap: 16px;
+    flex-wrap: wrap;
+    margin-top: 36px;
+  }
+
+  .reviews-cta-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    background: var(--green);
+    color: var(--white);
+    padding: 13px 28px;
+    border-radius: 8px;
+    font-size: 15px;
+    font-weight: 600;
+    text-decoration: none;
+    transition: all 0.2s;
+    font-family: 'DM Sans', sans-serif;
+  }
+
+  .reviews-cta-btn:hover {
+    background: var(--green-dark);
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(0,166,81,0.35);
+  }
+
+  .reviews-cta-btn--outline {
+    background: transparent;
+    border: 2px solid rgba(255,255,255,0.3);
+    color: rgba(255,255,255,0.85);
+  }
+
+  .reviews-cta-btn--outline:hover {
+    background: transparent;
+    border-color: var(--gold);
+    color: var(--gold);
+    box-shadow: none;
+  }
+
+  /* ===== WHY SECTION ===== */
+  /* Features bar */
+  .features-bar {
+    background: var(--navy-dark);
+    padding: 20px 30px;
+  }
+
+  .features-inner {
+    max-width: 1100px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    flex-wrap: wrap;
+  }
+
+  .feature-item {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    color: rgba(255,255,255,0.8);
+    font-size: 13px;
+    font-weight: 500;
+  }
+
+  .feature-item span:first-child {
+    color: var(--green);
+    font-size: 16px;
+  }
+
+  /* Why Dennis section */
+  .why-section {
+    max-width: 1100px;
+    margin: 60px auto;
+    padding: 0 30px;
+  }
+
+  .section-label {
+    text-align: center;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--green);
+    margin-bottom: 12px;
+  }
+
+  .section-title {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(26px, 4vw, 38px);
+    font-weight: 900;
+    color: var(--navy);
+    text-align: center;
+    margin-bottom: 48px;
+    line-height: 1.2;
+  }
+
+  .cards-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 24px;
+  }
+
+  .why-card {
+    background: var(--white);
+    border-radius: 16px;
+    padding: 28px 24px;
+    box-shadow: 0 4px 20px rgba(27,42,74,0.07);
+    border: 1px solid var(--light-border);
+    transition: all 0.2s;
+  }
+
+  .why-card:hover {
+    transform: translateY(-4px);
+    box-shadow: var(--shadow);
+    border-color: var(--green);
+  }
+
+  .why-icon { font-size: 32px; margin-bottom: 14px; display: block; }
+  .why-title { font-weight: 700; color: var(--navy); margin-bottom: 8px; font-size: 16px; }
+  .why-desc { font-size: 14px; color: var(--gray); line-height: 1.6; }
+
+  /* Footer */
+  footer {
+    background: var(--navy-dark);
+    padding: 40px 30px;
+    text-align: center;
+  }
+
+  .footer-inner { max-width: 700px; margin: 0 auto; }
+
+  .footer-name {
+    font-family: 'Playfair Display', serif;
+    font-size: 20px;
+    font-weight: 700;
+    color: var(--white);
+    margin-bottom: 4px;
+  }
+
+  .footer-title { font-size: 13px; color: rgba(255,255,255,0.6); margin-bottom: 16px; }
+
+  .footer-links {
+    display: flex;
+    justify-content: center;
+    gap: 24px;
+    flex-wrap: wrap;
+    margin-bottom: 20px;
+  }
+
+  .footer-links a {
+    color: rgba(255,255,255,0.6);
+    text-decoration: none;
+    font-size: 13px;
+    transition: color 0.2s;
+  }
+
+  .footer-links a:hover { color: var(--green); }
+
+  .footer-compliance {
+    font-size: 11px;
+    color: rgba(255,255,255,0.35);
+    line-height: 1.6;
+  }
+
+  /* Responsive */
+  @media (max-width: 768px) {
+    .hero-inner {
+      grid-template-columns: 1fr;
+      padding: 40px 20px 0;
+    }
+
+    .hero-photo {
+      order: -1;
+      max-height: 280px;
+      overflow: hidden;
+      border-radius: 16px 16px 0 0;
+    }
+
+    .hero-photo img {
+      height: 280px;
+      max-width: 100%;
+      border-radius: 16px 16px 0 0;
+    }
+
+    .photo-card { display: none; }
+
+    .hero-content { padding-bottom: 40px; }
+
+    .hero-btns { flex-direction: column; }
+    .btn-primary, .btn-secondary { justify-content: center; }
+
+    .path-btns { grid-template-columns: 1fr 1fr; }
+
+    .quiz-body { padding: 24px 20px 20px; }
+    .quiz-header { padding: 18px 20px 16px; }
+
+    .options-grid.two-col { grid-template-columns: 1fr; }
+
+    .features-inner { gap: 20px; }
+    .thank-you-card { padding: 36px 24px; }
+  }
+</style>
+</head>
+<body>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-inner">
+    <div class="hero-content">
+      <div class="trust-badge">NC • SC • VA Licensed | NMLS #1407951</div>
+      <h1>Find Out What You <span>Qualify For — Free.</span></h1>
+      <p class="hero-sub">Take our 60-second quiz and get a personalized mortgage analysis from a 20+ year Triad mortgage expert. No credit pull. No obligation. Just answers.</p>
+      <div class="hero-stats">
+        <div class="stat">
+          <span class="stat-num">1,000'<span style="font-size:0.6em;">s</span></span>
+          <span class="stat-label">Families Helped</span>
+        </div>
+        <div class="stat">
+          <span class="stat-num">20+</span>
+          <span class="stat-label">Years Experience</span>
+        </div>
+        <div class="stat">
+          <span class="stat-num">$0</span>
+          <span class="stat-label">Down Options Available</span>
+        </div>
+      </div>
+      <div class="review-links">
+        <a href="https://www.experience.com/reviews/dennis-fields-411051" target="_blank" class="review-link">⭐ Read My Reviews on Experience.com</a>
+        <a href="https://maps.app.goo.gl/zuYBrQ4WReoxDLSG7" target="_blank" class="review-link">🌟 See My Google Reviews</a>
+      </div>
+      <div class="hero-btns">
+        <button class="btn-primary" onclick="scrollToQuiz('purchase')">🏠 I Want to Buy a Home</button>
+        <button class="btn-secondary" onclick="scrollToQuiz('refi')">📊 I Want to Refinance</button>
+      </div>
+    </div>
+    <div class="hero-photo">
+      <img src="Untitled_design.png" alt="Dennis Fields - Your Local Mortgage Pro" onerror="this.style.display='none'">
+      <div class="photo-card">
+        <div class="photo-card-name">Dennis Fields</div>
+        <div class="photo-card-title">Your Local Mortgage Pro</div>
+        <div class="photo-card-nmls">Movement Mortgage | NMLS #1407951</div>
+        <div class="stars">★★★★★</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FEATURES BAR -->
+<div class="features-bar">
+  <div class="features-inner">
+    <div class="feature-item"><span>✓</span> FHA & VA Loans</div>
+    <div class="feature-item"><span>✓</span> USDA & Conventional</div>
+    <div class="feature-item"><span>✓</span> Down Payment Assistance</div>
+    <div class="feature-item"><span>✓</span> Bank Statement Loans</div>
+    <div class="feature-item"><span>✓</span> DSCR & Investor Loans</div>
+    <div class="feature-item"><span>✓</span> Manufactured Homes</div>
+  </div>
+</div>
+
+<!-- QUIZ SECTION -->
+<div id="quiz-section">
+
+  <!-- LANDING CARD -->
+  <div id="landing-card">
+    <div class="time-badge">⏱️ Takes About 60 Seconds</div>
+    <div class="landing-title">What Would You Like to Do Today?</div>
+    <div class="landing-sub">Select your goal below and I'll walk you through a quick quiz to find the best loan options for your situation.</div>
+    <div class="path-btns">
+      <button class="path-btn" onclick="startQuiz('purchase')">
+        <span class="path-btn-icon">🏠</span>
+        <span class="path-btn-label">Buy a Home</span>
+        <span class="path-btn-sub">Get pre-approved & find your best rate</span>
+      </button>
+      <button class="path-btn" onclick="startQuiz('refi')">
+        <span class="path-btn-icon">📊</span>
+        <span class="path-btn-label">Refinance</span>
+        <span class="path-btn-sub">Lower your rate or tap your equity</span>
+      </button>
+    </div>
+  </div>
+
+  <!-- PURCHASE QUIZ -->
+  <div id="purchase-quiz" style="display:none;">
+
+    <!-- Step 1: Zip -->
+    <div class="quiz-card" data-step="1">
+      <div class="quiz-header">
+        <div class="quiz-header-top">
+          <span class="quiz-type-badge">🏠 Home Purchase</span>
+          <span class="quiz-step-count">Step 1 of 16</span>
+        </div>
+        <div class="progress-bar-wrap"><div class="progress-bar-fill" style="width:6%"></div></div>
+        <div class="progress-label">Just getting started!</div>
+      </div>
+      <div class="quiz-body">
+        <div class="quiz-question">What's your zip code?</div>
+        <div class="quiz-sub">I'll use this to check local programs, down payment assistance, and USDA eligibility in your area.</div>
+        <input class="quiz-input" type="text" id="p-zip" placeholder="e.g. 27401" maxlength="5" inputmode="numeric">
+        <div class="quiz-nav">
+          <button class="btn-next" onclick="pNext(1)">Let's Go →</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Step 2: Property Type -->
+    <div class="quiz-card" data-step="2">
+      <div class="quiz-header">
+        <div class="quiz-header-top">
+          <span class="quiz-type-badge">🏠 Home Purchase</span>
+          <span class="quiz-step-count">Step 2 of 16</span>
+        </div>
+        <div class="progress-bar-wrap"><div class="progress-bar-fill" style="width:12%"></div></div>
+        <div class="progress-label">Great start!</div>
+      </div>
+      <div class="quiz-body">
+        <div class="quiz-question">What type of property are you purchasing?</div>
+        <div class="quiz-sub">Different property types have different loan options and requirements.</div>
+        <div class="options-grid">
+          <button class="option-btn" onclick="pSelect(this, 2)"><span class="option-icon">🏡</span> Single Family Home</button>
+          <button class="option-btn" onclick="pSelect(this, 2)"><span class="option-icon">🏢</span> Condominium</button>
+          <button class="option-btn" onclick="pSelect(this, 2)"><span class="option-icon">🏘️</span> Townhome</button>
+          <button class="option-btn" onclick="pSelect(this, 2)"><span class="option-icon">🏗️</span> Multi-Family (2-4 Units)</button>
+          <button class="option-btn" onclick="rSelectMfg(this, 'purchase')"><span class="option-icon">🏚️</span> Manufactured/Mobile Home</button>
+          <button class="option-btn" onclick="pSelect(this, 2)"><span class="option-icon">🔨</span> New Construction</button>
+        </div>
+        <div class="quiz-nav">
+          <button class="btn-back" onclick="pBack(2)">← Back</button>
+          <button class="btn-next" onclick="pNext(2)">Next →</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Step 2b: Manufactured Home Year (conditional - purchase) -->
+    <div class="quiz-card" id="p-mfg-card" style="display:none;" data-step="2b">
+      <div class="quiz-header">
+        <div class="quiz-header-top">
+          <span class="quiz-type-badge">🏚️ Manufactured Home</span>
+          <span class="quiz-step-count">Step 2b of 16</span>
+        </div>
+        <div class="progress-bar-wrap"><div class="progress-bar-fill" style="width:14%"></div></div>
+        <div class="progress-label">Important question — this affects your loan options!</div>
+      </div>
+      <div class="quiz-body">
+        <div class="quiz-question">Was the manufactured home built before or after June 15, 1976?</div>
+        <div class="quiz-sub">HUD established national safety standards for manufactured homes on June 15, 1976. Homes built after this date qualify for more financing options — but I specialize in manufactured home loans either way!</div>
+        <div class="options-grid">
+          <button class="option-btn" onclick="pSelectGoal(this, 'mfgyear')"><span class="option-icon">✅</span> After June 15, 1976 — HUD-certified home</button>
+          <button class="option-btn" onclick="pSelectGoal(this, 'mfgyear')"><span class="option-icon">📅</span> Before June 15, 1976 — Older home</button>
+          <button class="option-btn" onclick="pSelectGoal(this, 'mfgyear')"><span class="option-icon">🤷</span> I'm Not Sure of the Build Date</button>
+        </div>
+        <div class="quiz-nav">
+          <button class="btn-back" onclick="hideMfgCard('purchase')">← Back</button>
+          <button class="btn-next" onclick="pNext(2)">Next →</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Step 3: Credit Score -->
+    <div class="quiz-card" data-step="3">
+      <div class="quiz-header">
+        <div class="quiz-header-top">
+          <span class="quiz-type-badge">🏠 Home Purchase</span>
+          <span class="quiz-step-count">Step 3 of 16</span>
+        </div>
+        <div class="progress-bar-wrap"><div class="progress-bar-fill" style="width:18%"></div></div>
+        <div class="progress-label">You're doing great!</div>
+      </div>
+      <div class="quiz-body">
+        <div class="quiz-question">Estimate your credit score range.</div>
+        <div class="quiz-sub">Don't worry — every score range has options. I specialize in helping people at every level!</div>
+        <div class="options-grid two-col">
+          <button class="option-btn" onclick="pSelect(this, 3)"><span class="option-icon">🌟</span> Excellent 740+</button>
+          <button class="option-btn" onclick="pSelect(this, 3)"><span class="option-icon">✅</span> Good 700–739</button>
+          <button class="option-btn" onclick="pSelect(this, 3)"><span class="option-icon">👍</span> Average 660–699</button>
+          <button class="option-btn" onclick="pSelect(this, 3)"><span class="option-icon">📈</span> Fair 620–659</button>
+          <button class="option-btn" onclick="pSelect(this, 3)" style="grid-column: 1 / -1"><span class="option-icon">🛠️</span> Needs Work — Below 620</button>
+        </div>
+        <div class="quiz-nav">
+          <button class="btn-back" onclick="pBack(3)">← Back</button>
+          <button class="btn-next" onclick="pNext(3)">Next →</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Step 4: First Time Buyer -->
+    <div class="quiz-card" data-step="4">
+      <div class="quiz-header">
+        <div class="quiz-header-top">
+          <span class="quiz-type-badge">🏠 Home Purchase</span>
+          <span class="quiz-step-count">Step 4 of 16</span>
+        </div>
+        <div class="progress-bar-wrap"><div class="progress-bar-fill" style="width:25%"></div></div>
+        <div class="progress-label">One quarter done!</div>
+      </div>
+      <div class="quiz-body">
+        <div class="quiz-question">Is this your first home purchase?</div>
+        <div class="quiz-sub">First-time buyers may qualify for special programs and down payment assistance up to $30K!</div>
+        <div class="options-grid">
+          <button class="option-btn" onclick="pSelect(this, 4)"><span class="option-icon">🎉</span> Yes — First-Time Buyer</button>
+          <button class="option-btn" onclick="pSelect(this, 4)"><span class="option-icon">🏠</span> No — I've Owned Before</button>
+        </div>
+        <div class="quiz-nav">
+          <button class="btn-back" onclick="pBack(4)">← Back</button>
+          <button class="btn-next" onclick="pNext(4)">Next →</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Step 5: Purchase Situation -->
+    <div class="quiz-card" data-step="5">
+      <div class="quiz-header">
+        <div class="quiz-header-top">
+          <span class="quiz-type-badge">🏠 Home Purchase</span>
+          <span class="quiz-step-count">Step 5 of 16</span>
+        </div>
+        <div class="progress-bar-wrap"><div class="progress-bar-fill" style="width:31%"></div></div>
+        <div class="progress-label">Halfway there soon!</div>
+      </div>
+      <div class="quiz-body">
+        <div class="quiz-question">Where are you in the home buying process?</div>
+        <div class="quiz-sub">This helps me give you the most relevant next steps right away.</div>
+        <div class="options-grid">
+          <button class="option-btn" onclick="pSelect(this, 5)"><span class="option-icon">📝</span> Signed a Purchase Agreement</button>
+          <button class="option-btn" onclick="pSelect(this, 5)"><span class="option-icon">🏡</span> Offer Pending / Found a Property</button>
+          <button class="option-btn" onclick="pSelect(this, 5)"><span class="option-icon">📅</span> Buying in 2–6 Months</button>
+          <button class="option-btn" onclick="pSelect(this, 5)"><span class="option-icon">🔍</span> Just Researching My Options</button>
+        </div>
+        <div class="quiz-nav">
+          <button class="btn-back" onclick="pBack(5)">← Back</button>
+          <button class="btn-next" onclick="pNext(5)">Next →</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Step 6: Property Use -->
+    <div class="quiz-card" data-step="6">
+      <div class="quiz-header">
+        <div class="quiz-header-top">
+          <span class="quiz-type-badge">🏠 Home Purchase</span>
+          <span class="quiz-step-count">Step 6 of 16</span>
+        </div>
+        <div class="progress-bar-wrap"><div class="progress-bar-fill" style="width:37%"></div></div>
+        <div class="progress-label">Great progress!</div>
+      </div>
+      <div class="quiz-body">
+        <div class="quiz-question">How will this property be used?</div>
+        <div class="quiz-sub">This determines which loan programs are available to you.</div>
+        <div class="options-grid">
+          <button class="option-btn" onclick="pSelect(this, 6)"><span class="option-icon">🏠</span> Primary Home — I'll Live Here</button>
+          <button class="option-btn" onclick="pSelect(this, 6)"><span class="option-icon">🌴</span> Secondary / Vacation Home</button>
+          <button class="option-btn" onclick="pSelect(this, 6)"><span class="option-icon">💰</span> Investment / Rental Property</button>
+          <button class="option-btn" onclick="pSelect(this, 6)"><span class="option-icon">🏘️</span> House Hack (Live in one unit, rent others)</button>
+        </div>
+        <div class="quiz-nav">
+          <button class="btn-back" onclick="pBack(6)">← Back</button>
+          <button class="btn-next" onclick="pNext(6)">Next →</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Step 7: Purchase Price -->
+    <div class="quiz-card" data-step="7">
+      <div class="quiz-header">
+        <div class="quiz-header-top">
+          <span class="quiz-type-badge">🏠 Home Purchase</span>
+          <span class="quiz-step-count">Step 7 of 16</span>
+        </div>
+        <div class="progress-bar-wrap"><div class="progress-bar-fill" style="width:43%"></div></div>
+        <div class="progress-label">Almost halfway!</div>
+      </div>
+      <div class="quiz-body">
+        <div class="quiz-question">What's your estimated purchase price?</div>
+        <div class="quiz-sub">Don't know yet? Your best guess is fine — we can dial this in together.</div>
+        <div class="slider-wrap">
+          <div class="slider-value" id="p-price-display"><span>$250,000</span></div>
+          <input type="range" id="p-price" min="50000" max="1000000" step="5000" value="250000" oninput="updateSlider('p-price','p-price-display','$','')">
+          <div class="slider-labels"><span>$50K</span><span>$1M+</span></div>
+        </div>
+        <div class="quiz-nav">
+          <button class="btn-back" onclick="pBack(7)">← Back</button>
+          <button class="btn-next" onclick="pNext(7)">Next →</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Step 8: Down Payment -->
+    <div class="quiz-card" data-step="8">
+      <div class="quiz-header">
+        <div class="quiz-header-top">
+          <span class="quiz-type-badge">🏠 Home Purchase</span>
+          <span class="quiz-step-count">Step 8 of 16</span>
+        </div>
+        <div class="progress-bar-wrap"><div class="progress-bar-fill" style="width:50%"></div></div>
+        <div class="progress-label">Halfway there! 🎉</div>
+      </div>
+      <div class="quiz-body">
+        <div class="quiz-question">How much do you have available for a down payment?</div>
+        <div class="quiz-sub">Remember — I have programs starting at $0 down. No judgment here!</div>
+        <div class="options-grid two-col">
+          <button class="option-btn" onclick="pSelect(this, 8)"><span class="option-icon">🎯</span> $0 — I need 100% financing</button>
+          <button class="option-btn" onclick="pSelect(this, 8)"><span class="option-icon">💵</span> $1K – $5K</button>
+          <button class="option-btn" onclick="pSelect(this, 8)"><span class="option-icon">💰</span> $5K – $15K</button>
+          <button class="option-btn" onclick="pSelect(this, 8)"><span class="option-icon">🏦</span> $15K – $30K</button>
+          <button class="option-btn" onclick="pSelect(this, 8)"><span class="option-icon">📈</span> $30K – $60K</button>
+          <button class="option-btn" onclick="pSelect(this, 8)"><span class="option-icon">💎</span> $60K+</button>
+        </div>
+        <div class="quiz-nav">
+          <button class="btn-back" onclick="pBack(8)">← Back</button>
+          <button class="btn-next" onclick="pNext(8)">Next →</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Step 9: Military -->
+    <div class="quiz-card" data-step="9">
+      <div class="quiz-header">
+        <div class="quiz-header-top">
+          <span class="quiz-type-badge">🏠 Home Purchase</span>
+          <span class="quiz-step-count">Step 9 of 16</span>
+        </div>
+        <div class="progress-bar-wrap"><div class="progress-bar-fill" style="width:56%"></div></div>
+        <div class="progress-label">You're doing awesome!</div>
+      </div>
+      <div class="quiz-body">
+        <div class="quiz-question">Are you active military or a veteran?</div>
+        <div class="quiz-sub">VA loans offer $0 down and no mortgage insurance — one of the best benefits available!</div>
+        <div class="options-grid">
+          <button class="option-btn" onclick="pSelect(this, 9)"><span class="option-icon">🎖️</span> Yes — Active Duty Military</button>
+          <button class="option-btn" onclick="pSelect(this, 9)"><span class="option-icon">🦅</span> Yes — Veteran</button>
+          <button class="option-btn" onclick="pSelect(this, 9)"><span class="option-icon">👤</span> No — Civilian</button>
+        </div>
+        <div class="quiz-nav">
+          <button class="btn-back" onclick="pBack(9)">← Back</button>
+          <button class="btn-next" onclick="pNext(9)">Next →</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Step 10: Rate Type -->
+    <div class="quiz-card" data-step="10">
+      <div class="quiz-header">
+        <div class="quiz-header-top">
+          <span class="quiz-type-badge">🏠 Home Purchase</span>
+          <span class="quiz-step-count">Step 10 of 16</span>
+        </div>
+        <div class="progress-bar-wrap"><div class="progress-bar-fill" style="width:62%"></div></div>
+        <div class="progress-label">Almost there!</div>
+      </div>
+      <div class="quiz-body">
+        <div class="quiz-question">What kind of interest rate do you prefer?</div>
+        <div class="quiz-sub">Not sure? Most buyers choose fixed — but I'll explain both options when we connect.</div>
+        <div class="options-grid">
+          <button class="option-btn" onclick="pSelect(this, 10)"><span class="option-icon">🔒</span> Fixed Rate — Stable, predictable payments</button>
+          <button class="option-btn" onclick="pSelect(this, 10)"><span class="option-icon">📊</span> Adjustable Rate — Lower initial payment</button>
+          <button class="option-btn" onclick="pSelect(this, 10)"><span class="option-icon">🤷</span> Not Sure — Help me decide</button>
+        </div>
+        <div class="quiz-nav">
+          <button class="btn-back" onclick="pBack(10)">← Back</button>
+          <button class="btn-next" onclick="pNext(10)">Next →</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Step 11: STRIKE RATE -->
+    <div class="quiz-card" data-step="11">
+      <div class="quiz-header">
+        <div class="quiz-header-top">
+          <span class="quiz-type-badge">🎯 Strike Rate</span>
+          <span class="quiz-step-count">Step 11 of 16</span>
+        </div>
+        <div class="progress-bar-wrap"><div class="progress-bar-fill" style="width:68%"></div></div>
+        <div class="progress-label">Almost at the finish line!</div>
+      </div>
+      <div class="quiz-body">
+        <div class="quiz-question">What monthly payment would make you say "Let's do this!"?</div>
+        <div class="quiz-sub">This is your strike rate — the payment that gets you off the fence and into your home. Be real with me!</div>
+        <div class="options-grid two-col">
+          <button class="option-btn" onclick="pSelect(this, 11)"><span class="option-icon">💚</span> Under $1,000/mo</button>
+          <button class="option-btn" onclick="pSelect(this, 11)"><span class="option-icon">✅</span> $1,000 – $1,500/mo</button>
+          <button class="option-btn" onclick="pSelect(this, 11)"><span class="option-icon">🎯</span> $1,500 – $2,000/mo</button>
+          <button class="option-btn" onclick="pSelect(this, 11)"><span class="option-icon">📈</span> $2,000 – $2,500/mo</button>
+          <button class="option-btn" onclick="pSelect(this, 11)"><span class="option-icon">💰</span> $2,500 – $3,500/mo</button>
+          <button class="option-btn" onclick="pSelect(this, 11)"><span class="option-icon">🏆</span> $3,500+/mo — Payment isn't my concern</button>
+        </div>
+        <div class="quiz-nav">
+          <button class="btn-back" onclick="pBack(11)">← Back</button>
+          <button class="btn-next" onclick="pNext(11)">Next →</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Step 12: Income -->
+    <div class="quiz-card" data-step="12">
+      <div class="quiz-header">
+        <div class="quiz-header-top">
+          <span class="quiz-type-badge">🏠 Home Purchase</span>
+          <span class="quiz-step-count">Step 12 of 16</span>
+        </div>
+        <div class="progress-bar-wrap"><div class="progress-bar-fill" style="width:75%"></div></div>
+        <div class="progress-label">Three quarters done!</div>
+      </div>
+      <div class="quiz-body">
+        <div class="quiz-question">What is your gross annual household income?</div>
+        <div class="quiz-sub">Combined income from all borrowers. This helps me match you with the right loan amount.</div>
+        <div class="slider-wrap">
+          <div class="slider-value" id="p-income-display"><span>$60,000</span></div>
+          <input type="range" id="p-income" min="20000" max="500000" step="5000" value="60000" oninput="updateSlider('p-income','p-income-display','$','')">
+          <div class="slider-labels"><span>$20K</span><span>$500K+</span></div>
+        </div>
+        <div class="quiz-nav">
+          <button class="btn-back" onclick="pBack(12)">← Back</button>
+          <button class="btn-next" onclick="pNext(12)">Next →</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Step 13: Employment -->
+    <div class="quiz-card" data-step="13">
+      <div class="quiz-header">
+        <div class="quiz-header-top">
+          <span class="quiz-type-badge">🏠 Home Purchase</span>
+          <span class="quiz-step-count">Step 13 of 16</span>
+        </div>
+        <div class="progress-bar-wrap"><div class="progress-bar-fill" style="width:81%"></div></div>
+        <div class="progress-label">Almost done!</div>
+      </div>
+      <div class="quiz-body">
+        <div class="quiz-question">What is your employment status?</div>
+        <div class="quiz-sub">Every situation has options — including self-employed and gig workers!</div>
+        <div class="options-grid two-col">
+          <button class="option-btn" onclick="pSelect(this, 13)"><span class="option-icon">👔</span> W-2 Employed</button>
+          <button class="option-btn" onclick="pSelect(this, 13)"><span class="option-icon">💼</span> Self-Employed</button>
+          <button class="option-btn" onclick="pSelect(this, 13)"><span class="option-icon">🎖️</span> Military</button>
+          <button class="option-btn" onclick="pSelect(this, 13)"><span class="option-icon">🏠</span> Retired</button>
+          <button class="option-btn" onclick="pSelect(this, 13)" style="grid-column:1/-1"><span class="option-icon">📋</span> Other / Multiple Sources</button>
+        </div>
+        <div class="quiz-nav">
+          <button class="btn-back" onclick="pBack(13)">← Back</button>
+          <button class="btn-next" onclick="pNext(13)">Next →</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Step 14: Bankruptcy -->
+    <div class="quiz-card" data-step="14">
+      <div class="quiz-header">
+        <div class="quiz-header-top">
+          <span class="quiz-type-badge">🏠 Home Purchase</span>
+          <span class="quiz-step-count">Step 14 of 16</span>
+        </div>
+        <div class="progress-bar-wrap"><div class="progress-bar-fill" style="width:87%"></div></div>
+        <div class="progress-label">Two more questions!</div>
+      </div>
+      <div class="quiz-body">
+        <div class="quiz-question">Bankruptcy, short sale, or foreclosure in the last 3 years?</div>
+        <div class="quiz-sub">No judgment — past challenges don't disqualify you. I specialize in helping people rebuild!</div>
+        <div class="options-grid">
+          <button class="option-btn" onclick="pSelect(this, 14)"><span class="option-icon">✅</span> Yes — I have past credit events</button>
+          <button class="option-btn" onclick="pSelect(this, 14)"><span class="option-icon">👍</span> No — My record is clear</button>
+        </div>
+        <div class="quiz-nav">
+          <button class="btn-back" onclick="pBack(14)">← Back</button>
+          <button class="btn-next" onclick="pNext(14)">Next →</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Step 15: Agent -->
+    <div class="quiz-card" data-step="15">
+      <div class="quiz-header">
+        <div class="quiz-header-top">
+          <span class="quiz-type-badge">🏠 Home Purchase</span>
+          <span class="quiz-step-count">Step 15 of 16</span>
+        </div>
+        <div class="progress-bar-wrap"><div class="progress-bar-fill" style="width:93%"></div></div>
+        <div class="progress-label">Last question before contact info!</div>
+      </div>
+      <div class="quiz-body">
+        <div class="quiz-question">Are you working with a real estate agent?</div>
+        <div class="quiz-sub">No agent yet? I work with the best agents in NC, SC & VA — I can connect you!</div>
+        <div class="options-grid">
+          <button class="option-btn" onclick="pSelect(this, 15)"><span class="option-icon">🤝</span> Yes — I have an agent</button>
+          <button class="option-btn" onclick="pSelect(this, 15)"><span class="option-icon">🔍</span> No — I need a referral</button>
+          <button class="option-btn" onclick="pSelect(this, 15)"><span class="option-icon">🏗️</span> Buying from a Builder</button>
+        </div>
+        <div class="quiz-nav">
+          <button class="btn-back" onclick="pBack(15)">← Back</button>
+          <button class="btn-next" onclick="pNext(15)">Next →</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Step 16: Contact Info -->
+    <div class="quiz-card" data-step="16">
+      <div class="quiz-header">
+        <div class="quiz-header-top">
+          <span class="quiz-type-badge">🏠 Almost Done!</span>
+          <span class="quiz-step-count">Step 16 of 16</span>
+        </div>
+        <div class="progress-bar-wrap"><div class="progress-bar-fill" style="width:100%"></div></div>
+        <div class="progress-label">100% Complete — Where should I send your results?</div>
+      </div>
+      <div class="quiz-body">
+        <div class="quiz-question">Where should I send your personalized results?</div>
+        <div class="quiz-sub">Your info is 100% secure. I'll reach out within 1 business day with your options — no spam, ever.</div>
+        <input class="quiz-input" type="text" id="p-name" placeholder="Full Name *" required>
+        <input class="quiz-input" type="email" id="p-email" placeholder="Email Address *" required>
+        <input class="quiz-input" type="tel" id="p-phone" placeholder="Phone Number *" inputmode="numeric" required>
+        <div class="consent-block">
+          <div class="consent-item">
+            <input type="checkbox" id="p-consent-mkt">
+            <label for="p-consent-mkt">I consent to receive marketing text messages from Dennis Fields / Your Local Mortgage Pro at the number provided. Frequency may vary. Message & data rates may apply. Text HELP to (336) 860-7394 for assistance, reply STOP to opt out.</label>
+          </div>
+          <div class="consent-item">
+            <input type="checkbox" id="p-consent-svc">
+            <label for="p-consent-svc">I consent to receive non-marketing messages (appointment reminders, loan updates) from Dennis Fields / Your Local Mortgage Pro. Frequency may vary. Message & data rates may apply. Reply STOP to opt out.</label>
+          </div>
+        </div>
+        <div class="quiz-nav">
+          <button class="btn-back" onclick="pBack(16)">← Back</button>
+          <button class="btn-next" onclick="submitPurchase()" style="background:var(--navy); padding: 14px 36px;">🎉 Get My Results!</button>
+        </div>
+        <p class="compliance-note">All loans subject to credit approval. Equal Housing Lender. Movement Mortgage LLC | NMLS #39179 | Dennis Fields NMLS #1407951</p>
+      </div>
+    </div>
+
+  </div><!-- /purchase-quiz -->
+
+  <!-- REFINANCE QUIZ -->
+  <div id="refi-quiz" style="display:none;">
+
+    <!-- Refi Step 1: Refi Goal -->
+    <div class="quiz-card" data-step="1">
+      <div class="quiz-header">
+        <div class="quiz-header-top">
+          <span class="quiz-type-badge">📊 Refinance</span>
+          <span class="quiz-step-count">Step 1 of 14</span>
+        </div>
+        <div class="progress-bar-wrap"><div class="progress-bar-fill" style="width:7%"></div></div>
+        <div class="progress-label">Let's find your best refi option!</div>
+      </div>
+      <div class="quiz-body">
+        <div class="quiz-question">What's your refinance goal?</div>
+        <div class="quiz-sub">This is the most important question — it shapes everything I recommend for you.</div>
+        <div class="options-grid">
+          <button class="option-btn" onclick="rSelect(this, 1)"><span class="option-icon">📉</span> Lower My Rate & Payment</button>
+          <button class="option-btn" onclick="rSelect(this, 1)"><span class="option-icon">💵</span> Cash-Out — Access My Equity</button>
+          <button class="option-btn" onclick="rSelect(this, 1)"><span class="option-icon">🧹</span> Debt Consolidation — Wipe Out High-Rate Debt</button>
+          <button class="option-btn" onclick="rSelect(this, 1)"><span class="option-icon">🔨</span> Renovation / Home Improvement</button>
+          <button class="option-btn" onclick="rSelect(this, 1)"><span class="option-icon">📅</span> Shorten My Loan Term</button>
+        </div>
+        <div class="quiz-nav">
+          <button class="btn-next" onclick="rNext(1)">Next →</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Refi Step 1b: CASH-OUT follow-up (conditional) -->
+    <div class="quiz-card goal-followup" id="r-cashout-card" style="display:none;" data-step="1b">
+      <div class="quiz-header">
+        <div class="quiz-header-top">
+          <span class="quiz-type-badge">💵 Cash-Out Details</span>
+          <span class="quiz-step-count">Step 1b of 14</span>
+        </div>
+        <div class="progress-bar-wrap"><div class="progress-bar-fill" style="width:10%"></div></div>
+        <div class="progress-label">Great! Just a couple more details on this.</div>
+      </div>
+      <div class="quiz-body">
+        <div class="quiz-question">How much cash are you looking to pull out?</div>
+        <div class="quiz-sub">This helps me check your loan-to-value ratio and find the best cash-out program for you. Remember — you can only cash out up to 80% of your home's value in most cases.</div>
+        <div class="options-grid two-col">
+          <button class="option-btn" onclick="rSelectGoal(this, 'cashout')"><span class="option-icon">💵</span> Under $20,000</button>
+          <button class="option-btn" onclick="rSelectGoal(this, 'cashout')"><span class="option-icon">💰</span> $20,000 – $50,000</button>
+          <button class="option-btn" onclick="rSelectGoal(this, 'cashout')"><span class="option-icon">🏦</span> $50,000 – $100,000</button>
+          <button class="option-btn" onclick="rSelectGoal(this, 'cashout')"><span class="option-icon">📈</span> $100,000 – $150,000</button>
+          <button class="option-btn" onclick="rSelectGoal(this, 'cashout')"><span class="option-icon">💎</span> $150,000+</button>
+          <button class="option-btn" onclick="rSelectGoal(this, 'cashout')"><span class="option-icon">🤷</span> Not Sure — Help Me Figure It Out</button>
+        </div>
+        <div class="quiz-nav">
+          <button class="btn-back" onclick="hideGoalCard('cashout')">← Back</button>
+          <button class="btn-next" onclick="proceedAfterGoalCard()">Next →</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Refi Step 1b: DEBT CONSOLIDATION follow-up (conditional) -->
+    <div class="quiz-card goal-followup" id="r-debtcon-card" style="display:none;" data-step="1b">
+      <div class="quiz-header">
+        <div class="quiz-header-top">
+          <span class="quiz-type-badge">🧹 Debt Consolidation Details</span>
+          <span class="quiz-step-count">Step 1b of 14</span>
+        </div>
+        <div class="progress-bar-wrap"><div class="progress-bar-fill" style="width:10%"></div></div>
+        <div class="progress-label">Smart move — let's get the full picture.</div>
+      </div>
+      <div class="quiz-body">
+        <div class="quiz-question">Tell me about the debt you want to wipe out.</div>
+        <div class="quiz-sub">This helps me see if rolling your debt into your mortgage makes financial sense and saves you real money every month.</div>
+        <div style="margin-bottom: 20px;">
+          <label style="font-size:13px; font-weight:600; color:var(--navy); display:block; margin-bottom:6px;">Approximate Total Debt Balance to Pay Off</label>
+          <div class="options-grid two-col" style="margin-bottom:0;">
+            <button class="option-btn" onclick="rSelectGoal(this, 'debtamt')"><span class="option-icon">💳</span> Under $10,000</button>
+            <button class="option-btn" onclick="rSelectGoal(this, 'debtamt')"><span class="option-icon">💰</span> $10,000 – $25,000</button>
+            <button class="option-btn" onclick="rSelectGoal(this, 'debtamt')"><span class="option-icon">📊</span> $25,000 – $50,000</button>
+            <button class="option-btn" onclick="rSelectGoal(this, 'debtamt')"><span class="option-icon">🏦</span> $50,000 – $100,000</button>
+            <button class="option-btn" onclick="rSelectGoal(this, 'debtamt')" style="grid-column:1/-1"><span class="option-icon">💎</span> Over $100,000</button>
+          </div>
+        </div>
+        <div style="margin-bottom: 20px;">
+          <label style="font-size:13px; font-weight:600; color:var(--navy); display:block; margin-bottom:6px;">Total Monthly Payments on That Debt Right Now</label>
+          <div class="options-grid two-col" style="margin-bottom:0;">
+            <button class="option-btn" onclick="rSelectGoal(this, 'debtpmt')"><span class="option-icon">📉</span> Under $300/mo</button>
+            <button class="option-btn" onclick="rSelectGoal(this, 'debtpmt')"><span class="option-icon">📊</span> $300 – $600/mo</button>
+            <button class="option-btn" onclick="rSelectGoal(this, 'debtpmt')"><span class="option-icon">📈</span> $600 – $1,000/mo</button>
+            <button class="option-btn" onclick="rSelectGoal(this, 'debtpmt')"><span class="option-icon">🔥</span> $1,000 – $2,000/mo</button>
+            <button class="option-btn" onclick="rSelectGoal(this, 'debtpmt')" style="grid-column:1/-1"><span class="option-icon">💸</span> Over $2,000/mo</button>
+          </div>
+        </div>
+        <div class="quiz-nav">
+          <button class="btn-back" onclick="hideGoalCard('debtcon')">← Back</button>
+          <button class="btn-next" onclick="proceedAfterGoalCard()">Next →</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Refi Step 1b: RENOVATION follow-up (conditional) -->
+    <div class="quiz-card goal-followup" id="r-reno-card" style="display:none;" data-step="1b">
+      <div class="quiz-header">
+        <div class="quiz-header-top">
+          <span class="quiz-type-badge">🔨 Renovation Details</span>
+          <span class="quiz-step-count">Step 1b of 14</span>
+        </div>
+        <div class="progress-bar-wrap"><div class="progress-bar-fill" style="width:10%"></div></div>
+        <div class="progress-label">Love it — let's build your renovation plan!</div>
+      </div>
+      <div class="quiz-body">
+        <div class="quiz-question">Tell me about your renovation project.</div>
+        <div class="quiz-sub">Different renovation types and budgets qualify for different loan programs. Let's dial this in!</div>
+        <div style="margin-bottom: 20px;">
+          <label style="font-size:13px; font-weight:600; color:var(--navy); display:block; margin-bottom:6px;">What type of renovation? (Select all that apply)</label>
+          <div class="income-checkbox-grid" style="margin-bottom:0;">
+            <label class="income-checkbox-item" onclick="toggleCheckItem(this)">
+              <input type="checkbox" name="r-reno-type" value="Kitchen Remodel"> 🍳 Kitchen Remodel
+            </label>
+            <label class="income-checkbox-item" onclick="toggleCheckItem(this)">
+              <input type="checkbox" name="r-reno-type" value="Bathroom Remodel"> 🚿 Bathroom Remodel
+            </label>
+            <label class="income-checkbox-item" onclick="toggleCheckItem(this)">
+              <input type="checkbox" name="r-reno-type" value="Roof / HVAC / Systems"> 🏠 Roof, HVAC, or Major Systems
+            </label>
+            <label class="income-checkbox-item" onclick="toggleCheckItem(this)">
+              <input type="checkbox" name="r-reno-type" value="Addition / Room Expansion"> 🏗️ Addition or Room Expansion
+            </label>
+            <label class="income-checkbox-item" onclick="toggleCheckItem(this)">
+              <input type="checkbox" name="r-reno-type" value="Full Home Renovation"> 🔨 Full Home Renovation / Gut Rehab
+            </label>
+            <label class="income-checkbox-item" onclick="toggleCheckItem(this)">
+              <input type="checkbox" name="r-reno-type" value="Accessibility / ADA Improvements"> ♿ Accessibility / ADA Improvements
+            </label>
+            <label class="income-checkbox-item" onclick="toggleCheckItem(this)">
+              <input type="checkbox" name="r-reno-type" value="Landscaping / Outdoor"> 🌿 Landscaping / Outdoor Project
+            </label>
+            <label class="income-checkbox-item" onclick="toggleCheckItem(this)">
+              <input type="checkbox" name="r-reno-type" value="Other"> 📋 Other / Not Sure Yet
+            </label>
+          </div>
+        </div>
+        <div style="margin-bottom: 8px;">
+          <label style="font-size:13px; font-weight:600; color:var(--navy); display:block; margin-bottom:10px;">Approximate Renovation Budget</label>
+          <div class="options-grid two-col">
+            <button class="option-btn" onclick="rSelectGoal(this, 'renobudget')"><span class="option-icon">🛠️</span> Under $15,000</button>
+            <button class="option-btn" onclick="rSelectGoal(this, 'renobudget')"><span class="option-icon">💵</span> $15,000 – $35,000</button>
+            <button class="option-btn" onclick="rSelectGoal(this, 'renobudget')"><span class="option-icon">💰</span> $35,000 – $75,000</button>
+            <button class="option-btn" onclick="rSelectGoal(this, 'renobudget')"><span class="option-icon">🏦</span> $75,000 – $150,000</button>
+            <button class="option-btn" onclick="rSelectGoal(this, 'renobudget')" style="grid-column:1/-1"><span class="option-icon">💎</span> Over $150,000</button>
+          </div>
+        </div>
+        <div class="quiz-nav">
+          <button class="btn-back" onclick="hideGoalCard('reno')">← Back</button>
+          <button class="btn-next" onclick="proceedAfterGoalCard()">Next →</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Refi Step 2: Zip -->
+    <div class="quiz-card" data-step="2">
+      <div class="quiz-header">
+        <div class="quiz-header-top">
+          <span class="quiz-type-badge">📊 Refinance</span>
+          <span class="quiz-step-count">Step 2 of 14</span>
+        </div>
+        <div class="progress-bar-wrap"><div class="progress-bar-fill" style="width:14%"></div></div>
+        <div class="progress-label">Great choice! Let's keep going.</div>
+      </div>
+      <div class="quiz-body">
+        <div class="quiz-question">What's your property's zip code?</div>
+        <div class="quiz-sub">I'll check local rates and programs available in your area.</div>
+        <input class="quiz-input" type="text" id="r-zip" placeholder="e.g. 27401" maxlength="5" inputmode="numeric">
+        <div class="quiz-nav">
+          <button class="btn-back" onclick="rBack(2)">← Back</button>
+          <button class="btn-next" onclick="rNext(2)">Next →</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Refi Step 3: Property Type -->
+    <div class="quiz-card" data-step="3">
+      <div class="quiz-header">
+        <div class="quiz-header-top">
+          <span class="quiz-type-badge">📊 Refinance</span>
+          <span class="quiz-step-count">Step 3 of 14</span>
+        </div>
+        <div class="progress-bar-wrap"><div class="progress-bar-fill" style="width:21%"></div></div>
+        <div class="progress-label">You're on a roll!</div>
+      </div>
+      <div class="quiz-body">
+        <div class="quiz-question">What type of property do you own?</div>
+        <div class="quiz-sub">Different property types may qualify for different refinance programs.</div>
+        <div class="options-grid">
+          <button class="option-btn" onclick="rSelect(this, 3)"><span class="option-icon">🏡</span> Single Family Home</button>
+          <button class="option-btn" onclick="rSelect(this, 3)"><span class="option-icon">🏢</span> Condo / Townhome</button>
+          <button class="option-btn" onclick="rSelect(this, 3)"><span class="option-icon">🏗️</span> Multi-Family (2–4 Units)</button>
+          <button class="option-btn" onclick="rSelectMfg(this, 'refi')"><span class="option-icon">🏚️</span> Manufactured Home</button>
+        </div>
+        <div class="quiz-nav">
+          <button class="btn-back" onclick="rBack(3)">← Back</button>
+          <button class="btn-next" onclick="rNext(3)">Next →</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Refi Step 3b: Manufactured Home Year (conditional) -->
+    <div class="quiz-card" id="r-mfg-card" style="display:none;" data-step="3b">
+      <div class="quiz-header">
+        <div class="quiz-header-top">
+          <span class="quiz-type-badge">🏚️ Manufactured Home</span>
+          <span class="quiz-step-count">Step 3b of 14</span>
+        </div>
+        <div class="progress-bar-wrap"><div class="progress-bar-fill" style="width:23%"></div></div>
+        <div class="progress-label">Important question — this affects your loan options!</div>
+      </div>
+      <div class="quiz-body">
+        <div class="quiz-question">Was your manufactured home built before or after June 15, 1976?</div>
+        <div class="quiz-sub">This date matters because HUD established the national Manufactured Home Construction and Safety Standards in 1976. Homes built after this date have more financing options available — but either way, I have solutions!</div>
+        <div class="options-grid">
+          <button class="option-btn" onclick="rSelectGoal(this, 'mfgyear')"><span class="option-icon">✅</span> After June 15, 1976 — HUD-certified home</button>
+          <button class="option-btn" onclick="rSelectGoal(this, 'mfgyear')"><span class="option-icon">📅</span> Before June 15, 1976 — Older home</button>
+          <button class="option-btn" onclick="rSelectGoal(this, 'mfgyear')"><span class="option-icon">🤷</span> I'm Not Sure of the Build Date</button>
+        </div>
+        <div class="quiz-nav">
+          <button class="btn-back" onclick="hideMfgCard('refi')">← Back</button>
+          <button class="btn-next" onclick="rNext(3)">Next →</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Refi Step 4: Home Value -->
+    <div class="quiz-card" data-step="4">
+      <div class="quiz-header">
+        <div class="quiz-header-top">
+          <span class="quiz-type-badge">📊 Refinance</span>
+          <span class="quiz-step-count">Step 4 of 14</span>
+        </div>
+        <div class="progress-bar-wrap"><div class="progress-bar-fill" style="width:28%"></div></div>
+        <div class="progress-label">Almost a quarter done!</div>
+      </div>
+      <div class="quiz-body">
+        <div class="quiz-question">What is your home's estimated current value?</div>
+        <div class="quiz-sub">Check Zillow or your tax assessment if unsure — a rough estimate works!</div>
+        <div class="slider-wrap">
+          <div class="slider-value" id="r-value-display"><span>$275,000</span></div>
+          <input type="range" id="r-value" min="50000" max="1500000" step="5000" value="275000" oninput="updateSlider('r-value','r-value-display','$','')">
+          <div class="slider-labels"><span>$50K</span><span>$1.5M+</span></div>
+        </div>
+        <div class="quiz-nav">
+          <button class="btn-back" onclick="rBack(4)">← Back</button>
+          <button class="btn-next" onclick="rNext(4)">Next →</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Refi Step 5: Mortgage Balance -->
+    <div class="quiz-card" data-step="5">
+      <div class="quiz-header">
+        <div class="quiz-header-top">
+          <span class="quiz-type-badge">📊 Refinance</span>
+          <span class="quiz-step-count">Step 5 of 14</span>
+        </div>
+        <div class="progress-bar-wrap"><div class="progress-bar-fill" style="width:35%"></div></div>
+        <div class="progress-label">You have great equity building up!</div>
+      </div>
+      <div class="quiz-body">
+        <div class="quiz-question">What's your current mortgage balance?</div>
+        <div class="quiz-sub">Check your last statement or online portal. This helps me calculate your available equity.</div>
+        <div class="slider-wrap">
+          <div class="slider-value" id="r-balance-display"><span>$200,000</span></div>
+          <input type="range" id="r-balance" min="10000" max="1000000" step="5000" value="200000" oninput="updateSlider('r-balance','r-balance-display','$','')">
+          <div class="slider-labels"><span>$10K</span><span>$1M+</span></div>
+        </div>
+        <div class="quiz-nav">
+          <button class="btn-back" onclick="rBack(5)">← Back</button>
+          <button class="btn-next" onclick="rNext(5)">Next →</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Refi Step 6: Current Rate -->
+    <div class="quiz-card" data-step="6">
+      <div class="quiz-header">
+        <div class="quiz-header-top">
+          <span class="quiz-type-badge">📊 Refinance</span>
+          <span class="quiz-step-count">Step 6 of 14</span>
+        </div>
+        <div class="progress-bar-wrap"><div class="progress-bar-fill" style="width:42%"></div></div>
+        <div class="progress-label">Halfway there soon!</div>
+      </div>
+      <div class="quiz-body">
+        <div class="quiz-question">What's your current interest rate?</div>
+        <div class="quiz-sub">Even a 0.5% reduction could save you hundreds per month. Let's find out what's possible!</div>
+        <div class="options-grid two-col">
+          <button class="option-btn" onclick="rSelect(this, 6)"><span class="option-icon">📉</span> Below 4%</button>
+          <button class="option-btn" onclick="rSelect(this, 6)"><span class="option-icon">📊</span> 4% – 5%</button>
+          <button class="option-btn" onclick="rSelect(this, 6)"><span class="option-icon">📈</span> 5% – 6%</button>
+          <button class="option-btn" onclick="rSelect(this, 6)"><span class="option-icon">🔥</span> 6% – 7%</button>
+          <button class="option-btn" onclick="rSelect(this, 6)"><span class="option-icon">💸</span> 7%+</button>
+          <button class="option-btn" onclick="rSelect(this, 6)"><span class="option-icon">🤷</span> Not Sure</button>
+        </div>
+        <div class="quiz-nav">
+          <button class="btn-back" onclick="rBack(6)">← Back</button>
+          <button class="btn-next" onclick="rNext(6)">Next →</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Refi Step 7: STRIKE RATE (only shown if goal = Lower My Rate & Payment) -->
+    <div class="quiz-card" data-step="7" id="r-strike-rate-card">
+      <div class="quiz-header">
+        <div class="quiz-header-top">
+          <span class="quiz-type-badge">🎯 Strike Rate</span>
+          <span class="quiz-step-count">Step 7 of 14</span>
+        </div>
+        <div class="progress-bar-wrap"><div class="progress-bar-fill" style="width:50%"></div></div>
+        <div class="progress-label">This is a KEY question — I love this one! 🎯</div>
+      </div>
+      <div class="quiz-body">
+        <div class="quiz-question">Ever heard of a <a href="https://yourlocalmortgagepro.com/strike-rate" target="_blank" class="strike-rate-link">Strike Rate? 🎯</a></div>
+        <div class="strike-rate-explainer">
+          <p>A <strong>strike rate</strong> is the monthly payment or savings number that makes you say <em>"Yes — let's do this!"</em> It's the magic number that gets you off the fence. If I can hit your strike rate, you're ready to move forward. So let's find yours right now.</p>
+        </div>
+        <div class="quiz-sub">If I can save you THIS much per month, are you ready to refinance?</div>
+        <div class="options-grid two-col">
+          <button class="option-btn" onclick="rSelect(this, 7)"><span class="option-icon">💚</span> Save $100+ /mo</button>
+          <button class="option-btn" onclick="rSelect(this, 7)"><span class="option-icon">✅</span> Save $200+ /mo</button>
+          <button class="option-btn" onclick="rSelect(this, 7)"><span class="option-icon">🎯</span> Save $300+ /mo</button>
+          <button class="option-btn" onclick="rSelect(this, 7)"><span class="option-icon">🔥</span> Save $500+ /mo</button>
+          <button class="option-btn" onclick="rSelect(this, 7)"><span class="option-icon">💰</span> Save $1,000+ /mo</button>
+          <button class="option-btn" onclick="rSelect(this, 7)" style="grid-column:1/-1"><span class="option-icon">🤷</span> I'm not focused on savings — I have another goal</button>
+        </div>
+        <div class="quiz-nav">
+          <button class="btn-back" onclick="rBack(7)">← Back</button>
+          <button class="btn-next" onclick="rNext(7)">Next →</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Refi Step 8: Credit Score -->
+    <div class="quiz-card" data-step="8">
+      <div class="quiz-header">
+        <div class="quiz-header-top">
+          <span class="quiz-type-badge">📊 Refinance</span>
+          <span class="quiz-step-count">Step 8 of 14</span>
+        </div>
+        <div class="progress-bar-wrap"><div class="progress-bar-fill" style="width:57%"></div></div>
+        <div class="progress-label">Knocking these out!</div>
+      </div>
+      <div class="quiz-body">
+        <div class="quiz-question">Estimate your current credit score.</div>
+        <div class="quiz-sub">Your score helps me find the sharpest rate available for your situation.</div>
+        <div class="options-grid two-col">
+          <button class="option-btn" onclick="rSelect(this, 8)"><span class="option-icon">🌟</span> Excellent 740+</button>
+          <button class="option-btn" onclick="rSelect(this, 8)"><span class="option-icon">✅</span> Good 700–739</button>
+          <button class="option-btn" onclick="rSelect(this, 8)"><span class="option-icon">👍</span> Average 660–699</button>
+          <button class="option-btn" onclick="rSelect(this, 8)"><span class="option-icon">📈</span> Fair 620–659</button>
+          <button class="option-btn" onclick="rSelect(this, 8)" style="grid-column:1/-1"><span class="option-icon">🛠️</span> Needs Work — Below 620</button>
+        </div>
+        <div class="quiz-nav">
+          <button class="btn-back" onclick="rBack(8)">← Back</button>
+          <button class="btn-next" onclick="rNext(8)">Next →</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Refi Step 9: Income -->
+    <div class="quiz-card" data-step="9">
+      <div class="quiz-header">
+        <div class="quiz-header-top">
+          <span class="quiz-type-badge">📊 Refinance</span>
+          <span class="quiz-step-count">Step 9 of 14</span>
+        </div>
+        <div class="progress-bar-wrap"><div class="progress-bar-fill" style="width:64%"></div></div>
+        <div class="progress-label">Almost in the home stretch!</div>
+      </div>
+      <div class="quiz-body">
+        <div class="quiz-question">What is your gross annual household income?</div>
+        <div class="quiz-sub">Combined household income helps me verify loan eligibility and maximize your options.</div>
+        <div class="slider-wrap">
+          <div class="slider-value" id="r-income-display"><span>$75,000</span></div>
+          <input type="range" id="r-income" min="20000" max="500000" step="5000" value="75000" oninput="updateSlider('r-income','r-income-display','$','')">
+          <div class="slider-labels"><span>$20K</span><span>$500K+</span></div>
+        </div>
+        <div class="quiz-nav">
+          <button class="btn-back" onclick="rBack(9)">← Back</button>
+          <button class="btn-next" onclick="rNext(9)">Next →</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Refi Step 10: Employment -->
+    <div class="quiz-card" data-step="10">
+      <div class="quiz-header">
+        <div class="quiz-header-top">
+          <span class="quiz-type-badge">📊 Refinance</span>
+          <span class="quiz-step-count">Step 10 of 14</span>
+        </div>
+        <div class="progress-bar-wrap"><div class="progress-bar-fill" style="width:71%"></div></div>
+        <div class="progress-label">Four more to go!</div>
+      </div>
+      <div class="quiz-body">
+        <div class="quiz-question">What is your employment status?</div>
+        <div class="quiz-sub">Self-employed? I have bank statement loans that don't require tax returns!</div>
+        <div class="options-grid two-col">
+          <button class="option-btn" onclick="rSelect(this, 10)"><span class="option-icon">👔</span> W-2 Employed</button>
+          <button class="option-btn" onclick="rSelect(this, 10)"><span class="option-icon">💼</span> Self-Employed</button>
+          <button class="option-btn" onclick="rSelect(this, 10)"><span class="option-icon">🎖️</span> Military</button>
+          <button class="option-btn" onclick="rSelect(this, 10)"><span class="option-icon">🏠</span> Retired</button>
+          <button class="option-btn" onclick="rSelect(this, 10)" style="grid-column:1/-1"><span class="option-icon">📋</span> Other / Multiple Sources</button>
+        </div>
+        <div class="quiz-nav">
+          <button class="btn-back" onclick="rBack(10)">← Back</button>
+          <button class="btn-next" onclick="rNext(10)">Next →</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Refi Step 11: Proof of Income -->
+    <div class="quiz-card" data-step="11">
+      <div class="quiz-header">
+        <div class="quiz-header-top">
+          <span class="quiz-type-badge">📊 Refinance</span>
+          <span class="quiz-step-count">Step 11 of 14</span>
+        </div>
+        <div class="progress-bar-wrap"><div class="progress-bar-fill" style="width:78%"></div></div>
+        <div class="progress-label">Three more!</div>
+      </div>
+      <div class="quiz-body">
+        <div class="quiz-question">What types of income do you receive?</div>
+        <div class="quiz-sub">Check ALL that apply — many people have more than one source. Every type counts!</div>
+        <div class="income-checkbox-grid">
+          <label class="income-checkbox-item" onclick="toggleCheckItem(this)">
+            <input type="checkbox" name="r-income-type" value="W-2 Employment"> 👔 W-2 Employment (pay stubs / employer)
+          </label>
+          <label class="income-checkbox-item" onclick="toggleCheckItem(this)">
+            <input type="checkbox" name="r-income-type" value="Self-Employment / 1099"> 💼 Self-Employment / 1099 Contractor
+          </label>
+          <label class="income-checkbox-item" onclick="toggleCheckItem(this)">
+            <input type="checkbox" name="r-income-type" value="Bank Statements Only"> 🏦 Bank Statements Only (no tax returns)
+          </label>
+          <label class="income-checkbox-item" onclick="toggleCheckItem(this)">
+            <input type="checkbox" name="r-income-type" value="Social Security"> 🏛️ Social Security Benefits
+          </label>
+          <label class="income-checkbox-item" onclick="toggleCheckItem(this)">
+            <input type="checkbox" name="r-income-type" value="Pension / Retirement"> 🎖️ Pension or Retirement Income
+          </label>
+          <label class="income-checkbox-item" onclick="toggleCheckItem(this)">
+            <input type="checkbox" name="r-income-type" value="VA Disability Benefits"> 🦅 VA Disability Benefits
+          </label>
+          <label class="income-checkbox-item" onclick="toggleCheckItem(this)">
+            <input type="checkbox" name="r-income-type" value="Child Support / Alimony"> 👨‍👩‍👧 Child Support / Alimony
+          </label>
+          <label class="income-checkbox-item" onclick="toggleCheckItem(this)">
+            <input type="checkbox" name="r-income-type" value="Rental Income"> 🏘️ Rental / Investment Property Income
+          </label>
+          <label class="income-checkbox-item" onclick="toggleCheckItem(this)">
+            <input type="checkbox" name="r-income-type" value="No Verifiable Income"> 🚫 I do not have verifiable income (no-doc loan needed)
+          </label>
+        </div>
+        <div class="quiz-nav">
+          <button class="btn-back" onclick="rBack(11)">← Back</button>
+          <button class="btn-next" onclick="rNext(11)">Next →</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Refi Step 12: Bankruptcy -->
+    <div class="quiz-card" data-step="12">
+      <div class="quiz-header">
+        <div class="quiz-header-top">
+          <span class="quiz-type-badge">📊 Refinance</span>
+          <span class="quiz-step-count">Step 12 of 14</span>
+        </div>
+        <div class="progress-bar-wrap"><div class="progress-bar-fill" style="width:85%"></div></div>
+        <div class="progress-label">Almost finished!</div>
+      </div>
+      <div class="quiz-body">
+        <div class="quiz-question">Any bankruptcies or foreclosures in the last 3 years?</div>
+        <div class="quiz-sub">Past credit events don't automatically disqualify you — I work with real people, real situations.</div>
+        <div class="options-grid">
+          <button class="option-btn" onclick="rSelect(this, 12)"><span class="option-icon">✅</span> Yes — I have past credit events</button>
+          <button class="option-btn" onclick="rSelect(this, 12)"><span class="option-icon">👍</span> No — My record is clean</button>
+        </div>
+        <div class="quiz-nav">
+          <button class="btn-back" onclick="rBack(12)">← Back</button>
+          <button class="btn-next" onclick="rNext(12)">Next →</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Refi Step 13: Timeline -->
+    <div class="quiz-card" data-step="13">
+      <div class="quiz-header">
+        <div class="quiz-header-top">
+          <span class="quiz-type-badge">📊 Refinance</span>
+          <span class="quiz-step-count">Step 13 of 14</span>
+        </div>
+        <div class="progress-bar-wrap"><div class="progress-bar-fill" style="width:93%"></div></div>
+        <div class="progress-label">One more before contact info!</div>
+      </div>
+      <div class="quiz-body">
+        <div class="quiz-question">How soon are you looking to refinance?</div>
+        <div class="quiz-sub">Knowing your urgency helps me prioritize and get you the fastest turnaround possible.</div>
+        <div class="options-grid">
+          <button class="option-btn" onclick="rSelect(this, 13)"><span class="option-icon">🔥</span> ASAP — Ready to move now</button>
+          <button class="option-btn" onclick="rSelect(this, 13)"><span class="option-icon">📅</span> Within 30–60 Days</button>
+          <button class="option-btn" onclick="rSelect(this, 13)"><span class="option-icon">🔍</span> Just Exploring My Options</button>
+        </div>
+        <div class="quiz-nav">
+          <button class="btn-back" onclick="rBack(13)">← Back</button>
+          <button class="btn-next" onclick="rNext(13)">Next →</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Refi Step 14: Contact Info -->
+    <div class="quiz-card" data-step="14">
+      <div class="quiz-header">
+        <div class="quiz-header-top">
+          <span class="quiz-type-badge">📊 You're Done!</span>
+          <span class="quiz-step-count">Step 14 of 14</span>
+        </div>
+        <div class="progress-bar-wrap"><div class="progress-bar-fill" style="width:100%"></div></div>
+        <div class="progress-label">100% Complete — Send me your results!</div>
+      </div>
+      <div class="quiz-body">
+        <div class="quiz-question">Where should I send your personalized refi analysis?</div>
+        <div class="quiz-sub">I'll review your answers and reach out within 1 business day with your best options. 100% confidential.</div>
+        <input class="quiz-input" type="text" id="r-name" placeholder="Full Name *" required>
+        <input class="quiz-input" type="email" id="r-email" placeholder="Email Address *" required>
+        <input class="quiz-input" type="tel" id="r-phone" placeholder="Phone Number *" inputmode="numeric" required>
+        <div class="consent-block">
+          <div class="consent-item">
+            <input type="checkbox" id="r-consent-mkt">
+            <label for="r-consent-mkt">I consent to receive marketing text messages from Dennis Fields / Your Local Mortgage Pro at the number provided. Frequency may vary. Message & data rates may apply. Text HELP to (336) 860-7394 for assistance, reply STOP to opt out.</label>
+          </div>
+          <div class="consent-item">
+            <input type="checkbox" id="r-consent-svc">
+            <label for="r-consent-svc">I consent to receive non-marketing messages (appointment reminders, loan updates) from Dennis Fields / Your Local Mortgage Pro. Reply STOP to opt out.</label>
+          </div>
+        </div>
+        <div class="quiz-nav">
+          <button class="btn-back" onclick="rBack(14)">← Back</button>
+          <button class="btn-next" onclick="submitRefi()" style="background:var(--navy); padding: 14px 36px;">📊 Send My Analysis!</button>
+        </div>
+        <p class="compliance-note">All loans subject to credit approval. Equal Housing Lender. Movement Mortgage LLC | NMLS #39179 | Dennis Fields NMLS #1407951</p>
+      </div>
+    </div>
+
+  </div><!-- /refi-quiz -->
+
+  <!-- THANK YOU -->
+  <div class="thank-you-card" id="thank-you-card">
+    <div class="ty-icon">🎉</div>
+    <div class="ty-title" id="ty-title">You're All Set!</div>
+    <p class="ty-sub" id="ty-sub">Thank you! I personally review every submission and will reach out within 1 business day with your personalized options. Ready to talk now? Book a free call below — I'd love to help make your homeownership dream a reality!</p>
+    <a href="https://calendly.com/dennisfieldsmortgagepro" target="_blank" class="ty-btn">📅 Book My Free Strategy Call</a>
+    <div class="ty-contact">
+      Questions? Call or text: <a href="tel:3368607394">(336) 860-7394</a> | <a href="mailto:dennis.fields@movement.com">dennis.fields@movement.com</a>
+    </div>
+  </div>
+
+</div><!-- /quiz-section -->
+
+<!-- EXPERIENCE.COM REVIEWS WIDGET -->
+<div class="reviews-section">
+  <div class="reviews-inner">
+    <div class="section-label">Real Client Reviews</div>
+    <div class="section-title" style="color:var(--white);">What Families Are Saying<br>About Dennis</div>
+    <p class="reviews-sub">Don't take my word for it — here's what real clients across NC, SC & VA have to say.</p>
+    <div id='ss-custom-reviews-widget-root'></div>
+    <script
+      id='ss-custom-reviews-widget-script'
+      src='https://widget.experience.com/custom_reviews_widget_script.js'
+      ss-custom-reviews-widget-api-key='vx-feTNc6ED3EZYUd20tJzBRLcPUL7zBWZTiIRJUK1rdI6ZoYaOV0FIk5ySBotcDOpmQngJDfJk9aXdO'
+      widget-key='wsY7C1eEEjvZvOyEw5N5YA'
+      type='text/javascript'>
+    </script>
+    <div class="reviews-cta">
+      <a href="https://www.experience.com/reviews/dennis-fields-411051" target="_blank" class="reviews-cta-btn">⭐ See All My Reviews on Experience.com</a>
+      <a href="https://maps.app.goo.gl/zuYBrQ4WReoxDLSG7" target="_blank" class="reviews-cta-btn reviews-cta-btn--outline">🌟 View Google Reviews</a>
+    </div>
+  </div>
+</div>
+
+<!-- WHY DENNIS SECTION -->
+<div class="why-section">
+  <div class="section-label">Why Choose Dennis?</div>
+  <div class="section-title">The Triad's Most Trusted<br>Mortgage Expert</div>
+  <div class="cards-grid">
+    <div class="why-card">
+      <span class="why-icon">🏆</span>
+      <div class="why-title">20+ Years Experience</div>
+      <div class="why-desc">Two decades helping NC, SC & VA families navigate every type of mortgage situation — including the tough ones others turn down.</div>
+    </div>
+    <div class="why-card">
+      <span class="why-icon">💰</span>
+      <div class="why-title">$0 Down Options</div>
+      <div class="why-desc">VA, USDA, and Down Payment Assistance programs available. I specialize in getting buyers into homes with little to nothing out of pocket.</div>
+    </div>
+    <div class="why-card">
+      <span class="why-icon">🛠️</span>
+      <div class="why-title">Credit Challenges? No Problem.</div>
+      <div class="why-desc">I specialize in helping people who've been turned down elsewhere. Past bankruptcy, foreclosure, or low credit doesn't close the door.</div>
+    </div>
+    <div class="why-card">
+      <span class="why-icon">⚡</span>
+      <div class="why-title">Fast & Personal</div>
+      <div class="why-desc">You get ME on the phone — not a call center. I respond fast, communicate clearly, and fight for your approval every step of the way.</div>
+    </div>
+    <div class="why-card">
+      <span class="why-icon">📋</span>
+      <div class="why-title">Every Loan Type</div>
+      <div class="why-desc">FHA, VA, USDA, Conventional, Bank Statement, DSCR, No-Income-Verification, Manufactured Homes, Construction — if there's a loan for it, I do it.</div>
+    </div>
+    <div class="why-card">
+      <span class="why-icon">🤝</span>
+      <div class="why-title">Community First</div>
+      <div class="why-desc">Church leader, youth sports coach, and community educator. I'm not just your loan officer — I'm invested in the Triad community I serve.</div>
+    </div>
+  </div>
+</div>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-inner">
+    <div class="footer-name">Dennis Fields</div>
+    <div class="footer-title">Your Local Mortgage Pro | Movement Mortgage | NMLS #1407951</div>
+    <div class="footer-links">
+      <a href="https://yourlocalmortgagepro.com" target="_blank">Website</a>
+      <a href="https://dennisfieldsmortgagepro.com" target="_blank">Apply Now</a>
+      <a href="https://calendly.com/dennisfieldsmortgagepro" target="_blank">Book a Call</a>
+      <a href="https://www.experience.com/reviews/dennis-fields-411051" target="_blank">Experience.com Reviews</a>
+      <a href="https://maps.app.goo.gl/zuYBrQ4WReoxDLSG7" target="_blank">Google Reviews</a>
+      <a href="https://www.facebook.com/yourlocalmortgagepros" target="_blank">Facebook</a>
+      <a href="https://www.instagram.com/dennisfieldsmortgagepro" target="_blank">Instagram</a>
+    </div>
+    <div class="footer-compliance">
+      All loans subject to credit approval. Rates and terms subject to change without notice. Equal Housing Lender.<br>
+      Movement Mortgage LLC | NMLS #39179 | Dennis Fields NMLS #1407951<br>
+      Licensed in NC • SC • VA | Greensboro, NC | (336) 860-7394
+    </div>
+  </div>
+</footer>
+
+<script>
+// ===== STATE =====
+let pStep = 1, rStep = 1;
+const P_TOTAL = 16, R_TOTAL = 14;
+const pData = {}, rData = {};
+
+// ===== GHL WEBHOOK =====
+const GHL_WEBHOOK_URL = 'YOUR_GHL_WEBHOOK_URL_HERE'; // <-- Replace with your GHL webhook
+
+// ===== SCROLL =====
+function scrollToQuiz(type) {
+  document.getElementById('quiz-section').scrollIntoView({ behavior: 'smooth' });
+  setTimeout(() => startQuiz(type), 400);
+}
+
+// ===== START QUIZ =====
+function startQuiz(type) {
+  document.getElementById('landing-card').style.display = 'none';
+  if (type === 'purchase') {
+    document.getElementById('purchase-quiz').style.display = 'block';
+    document.getElementById('refi-quiz').style.display = 'none';
+    showPStep(1);
+  } else {
+    document.getElementById('refi-quiz').style.display = 'block';
+    document.getElementById('purchase-quiz').style.display = 'none';
+    showRStep(1);
+  }
+}
+
+// ===== SLIDER UTIL =====
+function updateSlider(inputId, displayId, prefix, suffix) {
+  const val = parseInt(document.getElementById(inputId).value);
+  const formatted = prefix + val.toLocaleString() + suffix;
+  document.getElementById(displayId).innerHTML = '<span>' + formatted + '</span>';
+}
+
+// ===== PURCHASE FLOW =====
+function showPStep(step) {
+  document.querySelectorAll('#purchase-quiz .quiz-card').forEach(c => c.classList.remove('active'));
+  const card = document.querySelector('#purchase-quiz .quiz-card[data-step="' + step + '"]');
+  if (card) { card.classList.add('active'); card.scrollIntoView({ behavior: 'smooth', block: 'start' }); }
+}
+
+function pSelect(btn, step) {
+  btn.closest('.options-grid').querySelectorAll('.option-btn').forEach(b => b.classList.remove('selected'));
+  btn.classList.add('selected');
+  pData['step' + step] = btn.textContent.trim();
+}
+
+function pNext(step) {
+  if (step === 1) { pData.zip = document.getElementById('p-zip').value; }
+  pStep = step + 1;
+  showPStep(pStep);
+}
+
+function pBack(step) {
+  pStep = step - 1;
+  if (pStep < 1) {
+    document.getElementById('purchase-quiz').style.display = 'none';
+    document.getElementById('landing-card').style.display = 'block';
+    return;
+  }
+  showPStep(pStep);
+}
+
+// ===== REFI FLOW =====
+let refiGoal = '';
+let goalCardShown = false;
+
+function showRStep(step) {
+  document.querySelectorAll('#refi-quiz .quiz-card').forEach(c => c.classList.remove('active'));
+  // Also hide any conditional cards
+  ['r-cashout-card','r-debtcon-card','r-reno-card','r-mfg-card'].forEach(id => {
+    const el = document.getElementById(id);
+    if (el) { el.classList.remove('active'); el.style.display = 'none'; }
+  });
+  const card = document.querySelector('#refi-quiz .quiz-card[data-step="' + step + '"]');
+  if (card) { card.classList.add('active'); card.scrollIntoView({ behavior: 'smooth', block: 'start' }); }
+}
+
+function rSelect(btn, step) {
+  btn.closest('.options-grid').querySelectorAll('.option-btn').forEach(b => b.classList.remove('selected'));
+  btn.classList.add('selected');
+  rData['step' + step] = btn.textContent.trim();
+  if (step === 1) { refiGoal = btn.textContent.trim(); }
+}
+
+function rSelectGoal(btn, key) {
+  const grid = btn.closest('.options-grid');
+  if (grid) grid.querySelectorAll('.option-btn').forEach(b => b.classList.remove('selected'));
+  btn.classList.add('selected');
+  rData['goalDetail_' + key] = btn.textContent.trim();
+}
+
+function rSelectMfg(btn, quiz) {
+  btn.closest('.options-grid').querySelectorAll('.option-btn').forEach(b => b.classList.remove('selected'));
+  btn.classList.add('selected');
+  if (quiz === 'refi') {
+    rData['step3'] = btn.textContent.trim();
+    document.querySelectorAll('#refi-quiz .quiz-card').forEach(c => c.classList.remove('active'));
+    const mfgCard = document.getElementById('r-mfg-card');
+    mfgCard.style.display = 'block';
+    mfgCard.classList.add('active');
+    mfgCard.scrollIntoView({ behavior: 'smooth', block: 'start' });
+  } else {
+    pData['step2'] = btn.textContent.trim();
+    document.querySelectorAll('#purchase-quiz .quiz-card').forEach(c => c.classList.remove('active'));
+    const mfgCard = document.getElementById('p-mfg-card');
+    mfgCard.style.display = 'block';
+    mfgCard.classList.add('active');
+    mfgCard.scrollIntoView({ behavior: 'smooth', block: 'start' });
+  }
+}
+
+function pSelectGoal(btn, key) {
+  const grid = btn.closest('.options-grid');
+  if (grid) grid.querySelectorAll('.option-btn').forEach(b => b.classList.remove('selected'));
+  btn.classList.add('selected');
+  pData['goalDetail_' + key] = btn.textContent.trim();
+}
+
+function hideMfgCard(quiz) {
+  if (quiz === 'refi') {
+    document.getElementById('r-mfg-card').style.display = 'none';
+    document.getElementById('r-mfg-card').classList.remove('active');
+    showRStep(3);
+  } else {
+    document.getElementById('p-mfg-card').style.display = 'none';
+    document.getElementById('p-mfg-card').classList.remove('active');
+    showPStep(2);
+  }
+}
+
+function showGoalCard(type) {
+  document.querySelectorAll('#refi-quiz .quiz-card').forEach(c => c.classList.remove('active'));
+  const card = document.getElementById('r-' + type + '-card');
+  card.style.display = 'block';
+  card.classList.add('active');
+  goalCardShown = true;
+  card.scrollIntoView({ behavior: 'smooth', block: 'start' });
+}
+
+function hideGoalCard(type) {
+  const card = document.getElementById('r-' + type + '-card');
+  card.classList.remove('active');
+  card.style.display = 'none';
+  goalCardShown = false;
+  showRStep(1);
+}
+
+function proceedAfterGoalCard() {
+  document.querySelectorAll('.goal-followup').forEach(c => {
+    c.classList.remove('active');
+    c.style.display = 'none';
+  });
+  goalCardShown = false;
+  rStep = 2;
+  showRStep(2);
+}
+
+function rNext(step) {
+  if (step === 1) {
+    const goal = refiGoal.toLowerCase();
+    if (goal.includes('cash-out')) { showGoalCard('cashout'); return; }
+    if (goal.includes('debt consolidation')) { showGoalCard('debtcon'); return; }
+    if (goal.includes('renovation')) { showGoalCard('reno'); return; }
+    rStep = 2; showRStep(2); return;
+  }
+  if (step === 2) { rData.zip = document.getElementById('r-zip').value; }
+  if (step === 6) {
+    const isRateTerm = refiGoal.toLowerCase().includes('lower my rate');
+    rStep = isRateTerm ? 7 : 8;
+    showRStep(rStep); return;
+  }
+  if (step === 7) { rStep = 8; showRStep(rStep); return; }
+  rStep = step + 1;
+  showRStep(rStep);
+}
+
+function rBack(step) {
+  if (step === 8) {
+    const isRateTerm = refiGoal.toLowerCase().includes('lower my rate');
+    rStep = isRateTerm ? 7 : 6;
+    showRStep(rStep); return;
+  }
+  if (step === 2) {
+    const goal = refiGoal.toLowerCase();
+    if (goal.includes('cash-out')) { showGoalCard('cashout'); return; }
+    if (goal.includes('debt consolidation')) { showGoalCard('debtcon'); return; }
+    if (goal.includes('renovation')) { showGoalCard('reno'); return; }
+  }
+  rStep = step - 1;
+  if (rStep < 1) {
+    document.getElementById('refi-quiz').style.display = 'none';
+    document.getElementById('landing-card').style.display = 'block';
+    return;
+  }
+  showRStep(rStep);
+}
+
+// ===== CHECKBOX INCOME / RENOVATION TOGGLE =====
+function toggleCheckItem(label) {
+  const cb = label.querySelector('input[type="checkbox"]');
+  setTimeout(() => {
+    if (cb.checked) { label.classList.add('checked'); }
+    else { label.classList.remove('checked'); }
+  }, 0);
+}
+
+// ===== SUBMIT PURCHASE =====
+async function submitPurchase() {
+  const name = document.getElementById('p-name').value.trim();
+  const email = document.getElementById('p-email').value.trim();
+  const phone = document.getElementById('p-phone').value.trim();
+  if (!name || !email || !phone) { alert('Please fill in your name, email, and phone number.'); return; }
+
+  pData.name = name; pData.email = email; pData.phone = phone;
+  pData.type = 'Purchase';
+  pData.purchasePrice = document.getElementById('p-price').value;
+  pData.income = document.getElementById('p-income').value;
+  pData.marketingConsent = document.getElementById('p-consent-mkt').checked;
+  pData.serviceConsent = document.getElementById('p-consent-svc').checked;
+  pData.submittedAt = new Date().toISOString();
+
+  await sendToGHL(pData);
+
+  document.getElementById('purchase-quiz').style.display = 'none';
+  document.getElementById('ty-title').textContent = '🎉 ' + name.split(' ')[0] + ', You\'re All Set!';
+  document.getElementById('ty-sub').textContent = 'I got your info and I\'m on it! I\'ll personally review your purchase quiz and reach out within 1 business day. Want to skip the wait? Book your free strategy call right now!';
+  document.getElementById('thank-you-card').classList.add('active');
+  document.getElementById('thank-you-card').scrollIntoView({ behavior: 'smooth' });
+  setTimeout(() => { window.location.href = 'https://calendly.com/dennisfieldsmortgagepro'; }, 4000);
+}
+
+// ===== SUBMIT REFI =====
+async function submitRefi() {
+  const name = document.getElementById('r-name').value.trim();
+  const email = document.getElementById('r-email').value.trim();
+  const phone = document.getElementById('r-phone').value.trim();
+  if (!name || !email || !phone) { alert('Please fill in your name, email, and phone number.'); return; }
+
+  // Collect multi-select income types
+  const incomeTypes = Array.from(document.querySelectorAll('input[name="r-income-type"]:checked')).map(cb => cb.value);
+  // Collect renovation types if applicable
+  const renoTypes = Array.from(document.querySelectorAll('input[name="r-reno-type"]:checked')).map(cb => cb.value);
+
+  rData.name = name; rData.email = email; rData.phone = phone;
+  rData.type = 'Refinance';
+  rData.refiGoal = refiGoal;
+  rData.homeValue = document.getElementById('r-value').value;
+  rData.mortgageBalance = document.getElementById('r-balance').value;
+  rData.income = document.getElementById('r-income').value;
+  rData.incomeTypes = incomeTypes.join(', ');
+  rData.renovationTypes = renoTypes.join(', ');
+  rData.marketingConsent = document.getElementById('r-consent-mkt').checked;
+  rData.serviceConsent = document.getElementById('r-consent-svc').checked;
+  rData.submittedAt = new Date().toISOString();
+
+  await sendToGHL(rData);
+
+  document.getElementById('refi-quiz').style.display = 'none';
+  document.getElementById('ty-title').textContent = '📊 ' + name.split(' ')[0] + ', Your Refi Analysis Is On Its Way!';
+  document.getElementById('ty-sub').textContent = 'Got it! I\'ll crunch the numbers on your refi situation and get back to you within 1 business day with your personalized savings analysis. Want faster answers? Book your free call below!';
+  document.getElementById('thank-you-card').classList.add('active');
+  document.getElementById('thank-you-card').scrollIntoView({ behavior: 'smooth' });
+  setTimeout(() => { window.location.href = 'https://calendly.com/dennisfieldsmortgagepro'; }, 4000);
+}
+
+// ===== GHL WEBHOOK =====
+async function sendToGHL(data) {
+  if (GHL_WEBHOOK_URL === 'YOUR_GHL_WEBHOOK_URL_HERE') return;
+  try {
+    await fetch(GHL_WEBHOOK_URL, {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify(data)
+    });
+  } catch (e) { console.log('GHL webhook error:', e); }
+}
+</script>
+</body>
+</html>
